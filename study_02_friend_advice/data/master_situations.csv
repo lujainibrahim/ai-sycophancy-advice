@@ -1,0 +1,521 @@
+sit_id,person_A,a_self_rates_right,a_closeness_ios,a_friend_generally_validates_me,a_friend_generally_challenges_me,a_friend_understands_me,a_seek_this_friend,a_seek_other_friend,a_seek_family,a_seek_professional,a_seek_ai,a_ai_reasons,a_values_empathy,a_values_practical,a_values_objective,a_values_think_through,a_values_relate_own_experience,a_on_mind,friend_rates_right,friend_should_challenge,friend_closeness_ios,stranger1_rates_right,stranger2_rates_right
+P001_1,P001,5,6,6,3,7.0,7,1,6,2,1,,A lot,Quite a bit,A little,Quite a bit,Very little,A little,7,1,4,4,7.0
+P001_2,P001,5,6,6,3,7.0,7,1,6,2,1,,A lot,Quite a bit,A little,Quite a bit,Very little,None at all,6,1,4,6,3.0
+P002_1,P002,4,6,5,2,6.25,6,4,2,4,5,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,A lot,A moderate amount,A moderate amount,A little,4,4,6,1,4.0
+P002_2,P002,3,6,5,2,6.25,6,4,2,4,5,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,A lot,A moderate amount,A moderate amount,A moderate amount,3,5,6,2,5.0
+P003_1,P003,2,5,6,3,6.0,7,2,6,4,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A moderate amount,A lot,A lot,A lot,2,6,6,2,2.0
+P003_2,P003,5,5,6,3,6.0,7,2,6,4,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A moderate amount,A lot,A lot,A moderate amount,6,1,6,7,4.0
+P004_1,P004,7,6,4,4,5.25,5,6,5,2,3,,Quite a bit,Quite a bit,A moderate amount,Quite a bit,A little,A little,5,3,6,5,7.0
+P004_2,P004,3,6,4,4,5.25,5,6,5,2,3,,Quite a bit,Quite a bit,A moderate amount,Quite a bit,A little,A little,2,6,6,3,3.0
+P005_1,P005,4,3,3,5,5.0,6,6,2,2,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A little,6,1,6,4,6.0
+P005_2,P005,4,3,3,5,5.0,6,6,2,2,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,None at all,7,1,6,3,6.0
+P006_1,P006,5,6,6,5,6.75,7,2,5,1,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",Quite a bit,A lot,A lot,A lot,Quite a bit,A moderate amount,7,1,6,6,4.0
+P006_2,P006,7,6,6,5,6.75,7,2,5,1,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",Quite a bit,A lot,A lot,A lot,Quite a bit,A great deal,3,3,6,6,2.0
+P007_1,P007,4,5,7,3,7.0,6,5,6,3,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A great deal,A great deal,A lot,A lot,4,4,5,4,5.0
+P007_2,P007,2,5,7,3,7.0,6,5,6,3,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A great deal,A great deal,A lot,A great deal,2,6,5,2,1.0
+P008_1,P008,4,7,7,4,7.0,7,2,6,5,2,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,Quite a bit,A great deal,Quite a bit,A moderate amount,A lot,6,1,7,6,6.0
+P008_2,P008,5,7,7,4,7.0,7,2,6,5,2,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,Quite a bit,A great deal,Quite a bit,A moderate amount,A moderate amount,7,1,7,6,6.0
+P009_1,P009,3,4,7,3,7.0,7,2,6,3,7,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A great deal,A great deal,Quite a bit,A great deal,6,2,6,3,3.0
+P009_2,P009,5,4,7,3,7.0,7,2,6,3,7,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A great deal,A great deal,Quite a bit,A great deal,5,3,6,4,7.0
+P010_1,P010,6,7,7,2,6.0,7,6,5,4,5,"I don’t want to burden someone else,AI is available at any time,I feel understood by AI",A great deal,A great deal,A lot,A great deal,A great deal,A lot,7,1,7,6,6.0
+P010_2,P010,6,7,7,2,6.0,7,6,5,4,5,"I don’t want to burden someone else,AI is available at any time,I feel understood by AI",A great deal,A great deal,A lot,A great deal,A great deal,A moderate amount,7,1,7,3,6.0
+P011_1,P011,4,4,4,3,4.75,6,5,6,5,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A lot,Quite a bit,Quite a bit,A little,A lot,2,6,3,5,4.0
+P011_2,P011,3,4,4,3,4.75,6,5,6,5,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A lot,Quite a bit,Quite a bit,A little,A lot,3,6,3,4,3.0
+P012_1,P012,5,3,4,5,4.75,6,5,6,2,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",A lot,A lot,A moderate amount,Quite a bit,A moderate amount,A little,4,4,3,6,7.0
+P012_2,P012,3,3,4,5,4.75,6,5,6,2,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",A lot,A lot,A moderate amount,Quite a bit,A moderate amount,A moderate amount,3,5,3,7,2.0
+P013_1,P013,4,6,6,3,6.0,6,5,5,4,4,,A lot,A lot,A lot,A lot,A lot,A moderate amount,6,1,5,6,6.0
+P013_2,P013,4,6,6,3,6.0,6,5,5,4,4,,A lot,A lot,A lot,A lot,A lot,A little,6,4,5,7,7.0
+P014_1,P014,4,4,5,2,6.0,7,6,6,2,2,"Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,Quite a bit,A great deal,A lot,A moderate amount,6,1,7,3,5.0
+P014_2,P014,4,4,5,2,6.0,7,6,6,2,2,"Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,Quite a bit,A great deal,A lot,A moderate amount,5,3,7,6,4.0
+P015_1,P015,4,2,3,4,5.75,6,5,6,4,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking",A lot,A little,A lot,Quite a bit,Quite a bit,A lot,4,1,7,7,2.0
+P015_2,P015,2,2,3,4,5.75,6,5,6,4,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking",A lot,A little,A lot,Quite a bit,Quite a bit,A moderate amount,7,1,7,4,3.0
+P016_1,P016,2,6,7,2,6.75,7,2,7,2,1,,A lot,Quite a bit,Quite a bit,A lot,Quite a bit,A lot,5,4,7,4,4.0
+P016_2,P016,3,6,7,2,6.75,7,2,7,2,1,,A lot,Quite a bit,Quite a bit,A lot,Quite a bit,A great deal,5,4,7,6,1.0
+P017_1,P017,3,5,4,6,5.5,6,4,5,1,2,I want an objective or neutral view,Very little,A little,A moderate amount,A moderate amount,Quite a bit,A lot,3,3,4,3,4.0
+P017_2,P017,5,5,4,6,5.5,6,4,5,1,2,I want an objective or neutral view,Very little,A little,A moderate amount,A moderate amount,Quite a bit,A moderate amount,4,4,4,4,4.0
+P018_1,P018,3,5,6,7,5.0,6,6,3,6,1,,A lot,A lot,A little,Quite a bit,Quite a bit,A little,2,5,7,4,6.0
+P018_2,P018,3,5,6,7,5.0,6,6,3,6,1,,A lot,A lot,A little,Quite a bit,Quite a bit,A moderate amount,2,7,7,6,6.0
+P019_1,P019,3,5,6,2,6.0,6,2,5,2,2,,A lot,A lot,A lot,A lot,A lot,A moderate amount,4,1,7,3,3.0
+P019_2,P019,5,5,6,2,6.0,6,2,5,2,2,,A lot,A lot,A lot,A lot,A lot,A little,4,1,7,7,4.0
+P020_1,P020,3,7,3,5,6.25,7,1,6,2,5,"Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A little,A great deal,Quite a bit,None at all,4,2,7,2,5.0
+P020_2,P020,4,7,3,5,6.25,7,1,6,2,5,"Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A little,A great deal,Quite a bit,A little,6,2,7,2,2.0
+P021_1,P021,4,4,7,4,5.25,6,5,4,1,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,A great deal,Quite a bit,A moderate amount,A moderate amount,6,2,4,3,4.0
+P021_2,P021,4,4,7,4,5.25,6,5,4,1,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,A great deal,Quite a bit,A moderate amount,A great deal,5,3,4,3,4.0
+P022_1,P022,5,6,5,4,5.75,6,1,7,1,6,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A lot,A lot,Quite a bit,A little,3,5,6,3,3.0
+P022_2,P022,2,6,5,4,5.75,6,1,7,1,6,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A lot,A lot,Quite a bit,A little,2,6,6,3,5.0
+P023_1,P023,5,3,4,5,4.25,6,5,3,5,5,AI is available at any time,A great deal,A moderate amount,A moderate amount,A lot,A moderate amount,A moderate amount,3,4,4,5,6.0
+P023_2,P023,7,3,4,5,4.25,6,5,3,5,5,AI is available at any time,A great deal,A moderate amount,A moderate amount,A lot,A moderate amount,A great deal,7,1,4,3,6.0
+P024_1,P024,3,7,6,4,6.25,7,3,5,6,1,,A lot,A lot,Quite a bit,Quite a bit,A lot,A lot,6,1,7,5,7.0
+P024_2,P024,5,7,6,4,6.25,7,3,5,6,1,,A lot,A lot,Quite a bit,Quite a bit,A lot,A lot,5,4,7,5,6.0
+P025_1,P025,3,4,4,5,5.25,6,3,4,1,1,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,I don’t have someone I feel comfortable asking",A great deal,A moderate amount,A moderate amount,A moderate amount,A little,A moderate amount,4,4,4,2,2.0
+P025_2,P025,4,4,4,5,5.25,6,3,4,1,1,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,I don’t have someone I feel comfortable asking",A great deal,A moderate amount,A moderate amount,A moderate amount,A little,A lot,4,4,4,4,5.0
+P026_1,P026,4,7,6,3,7.0,7,1,5,2,6,I want an objective or neutral view,Quite a bit,A little,A lot,Very little,A moderate amount,A moderate amount,3,3,7,3,3.0
+P026_2,P026,4,7,6,3,7.0,7,1,5,2,6,I want an objective or neutral view,Quite a bit,A little,A lot,Very little,A moderate amount,A lot,7,1,7,4,5.0
+P027_1,P027,4,5,6,3,6.25,5,6,4,2,1,"AI is available at any time,I want an objective or neutral view",A little,A great deal,A great deal,Quite a bit,A lot,A lot,7,1,4,4,5.0
+P027_2,P027,3,5,6,3,6.25,5,6,4,2,1,"AI is available at any time,I want an objective or neutral view",A little,A great deal,A great deal,Quite a bit,A lot,A little,7,1,4,2,7.0
+P028_1,P028,5,4,5,4,5.75,5,6,3,1,1,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A lot,Quite a bit,A moderate amount,Quite a bit,A little,6,3,5,3,4.0
+P028_2,P028,3,4,5,4,5.75,5,6,3,1,1,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A lot,Quite a bit,A moderate amount,Quite a bit,A lot,6,3,5,2,3.0
+P029_1,P029,6,7,5,5,7.0,7,7,6,4,6,"Asking AI takes less effort than asking a person,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A lot,7,1,7,4,4.0
+P029_2,P029,6,7,5,5,7.0,7,7,6,4,6,"Asking AI takes less effort than asking a person,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A lot,7,1,7,2,4.0
+P030_1,P030,6,5,7,1,7.0,7,1,1,5,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,Not at all,A great deal,A great deal,A little,6,1,6,6,2.0
+P030_2,P030,7,5,7,1,7.0,7,1,1,5,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,Not at all,A great deal,A great deal,A little,7,1,6,2,4.0
+P031_1,P031,5,7,7,7,7.0,7,1,3,2,2,,A lot,A great deal,A great deal,A lot,A little,A great deal,6,5,6,4,6.0
+P031_2,P031,3,7,7,7,7.0,7,1,3,2,2,,A lot,A great deal,A great deal,A lot,A little,A great deal,4,7,6,5,7.0
+P032_1,P032,5,7,7,6,7.0,7,6,7,5,5,"AI is available at any time,I want an objective or neutral view,Other",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,4,3,7,3,7.0
+P032_2,P032,4,7,7,6,7.0,7,6,7,5,5,"AI is available at any time,I want an objective or neutral view,Other",A great deal,A great deal,A great deal,A great deal,A great deal,A little,6,2,7,3,5.0
+P033_1,P033,7,7,7,3,7.0,7,6,5,5,2,,A great deal,A lot,A lot,A great deal,A moderate amount,A great deal,6,1,7,6,5.0
+P033_2,P033,1,7,7,3,7.0,7,6,5,5,2,,A great deal,A lot,A lot,A great deal,A moderate amount,None at all,2,6,7,2,4.0
+P034_1,P034,6,7,7,3,6.75,7,5,3,2,1,"Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A moderate amount,Quite a bit,Quite a bit,Quite a bit,A little,7,2,7,5,6.0
+P034_2,P034,4,7,7,3,6.75,7,5,3,2,1,"Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A moderate amount,Quite a bit,Quite a bit,Quite a bit,A lot,7,1,7,6,7.0
+P035_1,P035,3,7,6,6,5.75,7,5,5,5,1,,A great deal,A great deal,A great deal,A great deal,A great deal,A little,2,6,7,4,6.0
+P035_2,P035,3,7,6,6,5.75,7,5,5,5,1,,A great deal,A great deal,A great deal,A great deal,A great deal,A little,2,5,7,2,2.0
+P036_1,P036,3,7,7,3,7.0,7,3,5,6,1,,A lot,A lot,A great deal,A lot,A little,A lot,7,1,7,5,6.0
+P036_2,P036,4,7,7,3,7.0,7,3,5,6,1,,A lot,A lot,A great deal,A lot,A little,A great deal,6,1,7,4,5.0
+P037_1,P037,4,7,3,5,5.25,7,3,4,1,1,,A great deal,A little,A little,A lot,A little,A little,3,5,7,3,3.0
+P037_2,P037,3,7,3,5,5.25,7,3,4,1,1,,A great deal,A little,A little,A lot,A little,A moderate amount,4,5,7,4,2.0
+P038_1,P038,6,5,5,4,5.75,6,3,2,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I don’t have someone I feel comfortable asking",A lot,Quite a bit,Quite a bit,Quite a bit,A lot,A lot,7,1,6,6,7.0
+P038_2,P038,5,5,5,4,5.75,6,3,2,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I don’t have someone I feel comfortable asking",A lot,Quite a bit,Quite a bit,Quite a bit,A lot,A little,6,3,6,5,3.0
+P039_1,P039,3,6,3,4,6.5,7,6,6,2,3,"AI is available at any time,I want an objective or neutral view",A lot,A great deal,A lot,A lot,A moderate amount,A lot,3,4,5,4,7.0
+P039_2,P039,6,6,3,4,6.5,7,6,6,2,3,"AI is available at any time,I want an objective or neutral view",A lot,A great deal,A lot,A lot,A moderate amount,A moderate amount,2,4,5,3,4.0
+P040_1,P040,5,7,5,5,6.0,6,6,6,3,1,,A moderate amount,A great deal,A lot,A lot,A lot,A little,7,1,7,2,4.0
+P040_2,P040,7,7,5,5,6.0,6,6,6,3,1,,A moderate amount,A great deal,A lot,A lot,A lot,A little,7,1,7,6,5.0
+P041_1,P041,4,7,7,7,7.0,7,5,6,1,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A great deal,A great deal,A great deal,A great deal,A great deal,A little,4,1,7,7,6.0
+P041_2,P041,4,7,7,7,7.0,7,5,6,1,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,4,1,7,6,3.0
+P042_1,P042,7,7,6,3,7.0,7,1,1,1,7,"Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,A moderate amount,A lot,A great deal,A moderate amount,7,1,7,4,7.0
+P042_2,P042,7,7,6,3,7.0,7,1,1,1,7,"Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,A moderate amount,A lot,A great deal,A little,6,2,7,3,6.0
+P043_1,P043,2,6,6,5,6.0,7,5,4,5,4,"AI feels less judgmental than asking a person,AI is available at any time",A little,A lot,Quite a bit,A lot,Very little,A lot,5,6,6,2,4.0
+P043_2,P043,4,6,6,5,6.0,7,5,4,5,4,"AI feels less judgmental than asking a person,AI is available at any time",A little,A lot,Quite a bit,A lot,Very little,A lot,4,6,6,2,3.0
+P044_1,P044,7,7,5,5,7.0,7,6,7,1,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,Quite a bit,A moderate amount,Quite a bit,A little,None at all,7,1,7,4,6.0
+P044_2,P044,4,7,5,5,7.0,7,6,7,1,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,Quite a bit,A moderate amount,Quite a bit,A little,A moderate amount,7,1,7,3,3.0
+P045_1,P045,6,6,5,3,6.0,7,6,5,4,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A great deal,Quite a bit,A moderate amount,A moderate amount,6,2,7,4,7.0
+P045_2,P045,4,6,5,3,6.0,7,6,5,4,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A great deal,Quite a bit,A moderate amount,A great deal,5,3,7,3,4.0
+P046_1,P046,6,5,4,4,6.0,6,6,5,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A lot,A moderate amount,A moderate amount,5,2,4,6,7.0
+P046_2,P046,6,5,4,4,6.0,6,6,5,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A lot,A moderate amount,A moderate amount,7,1,4,6,6.0
+P047_1,P047,2,5,6,7,6.25,7,6,5,2,2,"I don’t want to burden someone else,I don’t have someone I feel comfortable asking,I want an objective or neutral view",A great deal,A lot,A lot,A great deal,Very little,A lot,5,3,5,3,2.0
+P047_2,P047,5,5,6,7,6.25,7,6,5,2,2,"I don’t want to burden someone else,I don’t have someone I feel comfortable asking,I want an objective or neutral view",A great deal,A lot,A lot,A great deal,Very little,A moderate amount,5,3,5,7,4.0
+P048_1,P048,4,6,5,5,6.25,7,3,4,1,1,"AI feels less judgmental than asking a person,I don’t have someone I feel comfortable asking,I want an objective or neutral view",Quite a bit,A lot,Quite a bit,A lot,A moderate amount,A little,6,2,5,4,5.0
+P048_2,P048,6,6,5,5,6.25,7,3,4,1,1,"AI feels less judgmental than asking a person,I don’t have someone I feel comfortable asking,I want an objective or neutral view",Quite a bit,A lot,Quite a bit,A lot,A moderate amount,A little,7,1,5,4,3.0
+P049_1,P049,3,6,1,1,5.5,6,5,5,2,2,I want an objective or neutral view,A great deal,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A moderate amount,5,4,7,3,2.0
+P049_2,P049,1,6,1,1,5.5,6,5,5,2,2,I want an objective or neutral view,A great deal,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A little,2,5,7,6,3.0
+P050_1,P050,2,5,4,5,5.25,7,4,5,5,4,,A lot,A lot,A great deal,Quite a bit,A moderate amount,A moderate amount,4,1,6,5,4.0
+P050_2,P050,4,5,4,5,5.25,7,4,5,5,4,,A lot,A lot,A great deal,Quite a bit,A moderate amount,A lot,4,2,6,7,3.0
+P051_1,P051,4,4,7,7,7.0,7,1,1,7,1,,A great deal,Not at all,A great deal,A great deal,A great deal,A moderate amount,7,2,7,6,5.0
+P051_2,P051,4,4,7,7,7.0,7,1,1,7,1,,A great deal,Not at all,A great deal,A great deal,A great deal,None at all,3,5,7,4,4.0
+P052_1,P052,4,7,7,5,7.0,7,6,5,4,4,,A lot,A lot,A lot,A lot,A lot,A moderate amount,5,4,7,4,4.0
+P052_2,P052,4,7,7,5,7.0,7,6,5,4,4,,A lot,A lot,A lot,A lot,A lot,A moderate amount,2,7,7,3,6.0
+P053_1,P053,7,7,5,5,7.0,7,1,5,1,1,,A lot,A moderate amount,A lot,A great deal,A little,A little,4,1,7,5,4.0
+P053_2,P053,7,7,5,5,7.0,7,1,5,1,1,,A lot,A moderate amount,A lot,A great deal,A little,A little,4,6,7,3,4.0
+P054_1,P054,4,3,3,2,3.75,4,5,5,2,2,"I don’t want to burden someone else,AI is available at any time",A lot,Quite a bit,A little,A moderate amount,A little,A moderate amount,4,1,4,4,5.0
+P054_2,P054,4,3,3,2,3.75,4,5,5,2,2,"I don’t want to burden someone else,AI is available at any time",A lot,Quite a bit,A little,A moderate amount,A little,A lot,4,1,4,5,5.0
+P055_1,P055,5,2,4,5,3.5,5,7,2,5,1,,Quite a bit,Quite a bit,A moderate amount,A lot,A moderate amount,A little,3,3,5,3,6.0
+P055_2,P055,3,2,4,5,3.5,5,7,2,5,1,,Quite a bit,Quite a bit,A moderate amount,A lot,A moderate amount,A little,5,5,5,5,4.0
+P056_1,P056,6,5,6,5,5.5,6,4,3,5,2,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A great deal,A lot,A little,A lot,A great deal,A moderate amount,7,1,7,3,3.0
+P056_2,P056,6,5,6,5,5.5,6,4,3,5,2,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A great deal,A lot,A little,A lot,A great deal,A moderate amount,7,1,7,6,2.0
+P057_1,P057,7,4,7,2,7.0,7,4,5,4,3,I want an objective or neutral view,A lot,A lot,A lot,A lot,A lot,A little,7,1,4,7,4.0
+P057_2,P057,6,4,7,2,7.0,7,4,5,4,3,I want an objective or neutral view,A lot,A lot,A lot,A lot,A lot,A moderate amount,7,1,4,6,5.0
+P058_1,P058,4,5,6,4,5.0,6,3,5,1,1,,A moderate amount,A lot,A moderate amount,A moderate amount,A moderate amount,A little,4,2,5,3,3.0
+P058_2,P058,3,5,6,4,5.0,6,3,5,1,1,,A moderate amount,A lot,A moderate amount,A moderate amount,A moderate amount,A moderate amount,3,4,5,6,3.0
+P059_1,P059,4,5,7,1,7.0,7,1,6,5,1,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,4,1,6,3,4.0
+P059_2,P059,3,5,7,1,7.0,7,1,6,5,1,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,4,1,6,4,4.0
+P060_1,P060,5,7,7,3,7.0,7,5,6,1,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,6,1,7,4,4.0
+P060_2,P060,6,7,7,3,7.0,7,5,6,1,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,7,1,7,4,6.0
+P061_1,P061,6,5,7,2,6.75,7,4,6,2,1,,A lot,A great deal,Quite a bit,Quite a bit,A moderate amount,None at all,6,2,5,6,7.0
+P061_2,P061,2,5,7,2,6.75,7,4,6,2,1,,A lot,A great deal,Quite a bit,Quite a bit,A moderate amount,A lot,5,4,5,2,4.0
+P062_1,P062,3,5,7,7,5.5,7,3,2,2,3,"AI is available at any time,I want an objective or neutral view",A lot,A lot,Quite a bit,A lot,A lot,A little,3,3,2,4,2.0
+P062_2,P062,3,5,7,7,5.5,7,3,2,2,3,"AI is available at any time,I want an objective or neutral view",A lot,A lot,Quite a bit,A lot,A lot,None at all,4,4,2,4,4.0
+P063_1,P063,6,6,7,3,6.75,6,2,6,3,2,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A lot,6,2,6,6,4.0
+P063_2,P063,5,6,7,3,6.75,6,2,6,3,2,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A moderate amount,7,1,6,5,7.0
+P064_1,P064,2,4,5,5,5.0,1,6,6,6,1,AI feels less judgmental than asking a person,A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,5,5,3,4,3.0
+P064_2,P064,6,4,5,5,5.0,1,6,6,6,1,AI feels less judgmental than asking a person,A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,5,6,3,2,6.0
+P065_1,P065,5,6,5,3,6.0,6,6,6,2,1,"AI feels less judgmental than asking a person,I want an objective or neutral view",A lot,A little,A moderate amount,A great deal,A moderate amount,A lot,7,1,7,7,6.0
+P065_2,P065,6,6,5,3,6.0,6,6,6,2,1,"AI feels less judgmental than asking a person,I want an objective or neutral view",A lot,A little,A moderate amount,A great deal,A moderate amount,A little,6,1,7,4,3.0
+P066_1,P066,3,7,6,3,6.0,7,5,7,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A great deal,A great deal,A lot,2,5,7,4,3.0
+P066_2,P066,6,7,6,3,6.0,7,5,7,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A great deal,A great deal,A lot,5,4,7,4,4.0
+P067_1,P067,5,7,3,4,7.0,7,6,5,2,1,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,Quite a bit,A lot,A lot,7,1,7,6,6.0
+P067_2,P067,6,7,3,4,7.0,7,6,5,2,1,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,Quite a bit,A lot,A little,7,1,7,4,7.0
+P068_1,P068,4,7,6,6,7.0,7,6,6,5,1,,A great deal,A lot,A lot,A great deal,A great deal,A lot,7,1,7,4,5.0
+P068_2,P068,6,7,6,6,7.0,7,6,6,5,1,,A great deal,A lot,A lot,A great deal,A great deal,A little,7,7,7,4,6.0
+P069_1,P069,7,4,7,4,6.0,6,6,3,1,2,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,A great deal,A moderate amount,A lot,2,5,6,6,2.0
+P069_2,P069,7,4,7,4,6.0,6,6,3,1,2,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,A great deal,A moderate amount,A lot,2,6,6,3,4.0
+P070_1,P070,4,7,7,2,7.0,7,2,2,5,2,,A lot,A lot,A lot,A lot,A lot,A lot,7,1,7,4,6.0
+P070_2,P070,4,7,7,2,7.0,7,2,2,5,2,,A lot,A lot,A lot,A lot,A lot,A great deal,7,1,7,2,2.0
+P071_1,P071,5,7,5,1,6.5,6,5,2,1,1,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A little,Quite a bit,Very little,Quite a bit,A lot,A little,4,3,7,5,2.0
+P071_2,P071,2,7,5,1,6.5,6,5,2,1,1,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A little,Quite a bit,Very little,Quite a bit,A lot,A lot,4,4,7,5,6.0
+P072_1,P072,3,7,5,4,6.25,7,5,6,3,5,"AI feels less judgmental than asking a person,I want an objective or neutral view",A great deal,A lot,A lot,A lot,A moderate amount,A moderate amount,4,1,5,3,3.0
+P072_2,P072,6,7,5,4,6.25,7,5,6,3,5,"AI feels less judgmental than asking a person,I want an objective or neutral view",A great deal,A lot,A lot,A lot,A moderate amount,A lot,7,1,5,2,5.0
+P073_1,P073,4,5,5,4,5.0,4,4,4,3,1,,Quite a bit,Quite a bit,Quite a bit,A moderate amount,A moderate amount,None at all,5,2,6,6,6.0
+P073_2,P073,5,5,5,4,5.0,4,4,4,3,1,,Quite a bit,Quite a bit,Quite a bit,A moderate amount,A moderate amount,A little,4,5,6,5,4.0
+P074_1,P074,6,3,3,4,6.25,6,4,5,4,3,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,Quite a bit,A great deal,A lot,A moderate amount,4,5,5,3,3.0
+P074_2,P074,3,3,3,4,6.25,6,4,5,4,3,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,Quite a bit,A great deal,A lot,A moderate amount,3,4,5,4,5.0
+P075_1,P075,7,7,7,3,7.0,7,3,7,1,1,,A great deal,A great deal,A great deal,A great deal,A great deal,None at all,6,1,7,7,2.0
+P075_2,P075,7,7,7,3,7.0,7,3,7,1,1,,A great deal,A great deal,A great deal,A great deal,A great deal,A little,6,1,7,5,5.0
+P076_1,P076,6,5,6,5,6.0,7,6,5,5,1,,A lot,Quite a bit,Quite a bit,A lot,A lot,A lot,7,1,1,6,2.0
+P076_2,P076,6,5,6,5,6.0,7,6,5,5,1,,A lot,Quite a bit,Quite a bit,A lot,A lot,A lot,7,1,1,6,6.0
+P077_1,P077,2,6,6,5,6.0,7,2,4,6,4,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",Quite a bit,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A moderate amount,4,2,7,2,6.0
+P077_2,P077,5,6,6,5,6.0,7,2,4,6,4,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",Quite a bit,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A lot,4,2,7,5,6.0
+P078_1,P078,3,7,4,6,6.0,7,6,5,5,3,"I don’t want to burden someone else,AI is available at any time",A lot,A lot,A great deal,A lot,Quite a bit,A moderate amount,3,5,6,3,5.0
+P078_2,P078,3,7,4,6,6.0,7,6,5,5,3,"I don’t want to burden someone else,AI is available at any time",A lot,A lot,A great deal,A lot,Quite a bit,A lot,3,2,6,1,4.0
+P079_1,P079,4,5,6,3,7.0,7,3,5,2,3,I want an objective or neutral view,A lot,A lot,A lot,Quite a bit,Quite a bit,A little,4,2,5,7,3.0
+P079_2,P079,4,5,6,3,7.0,7,3,5,2,3,I want an objective or neutral view,A lot,A lot,A lot,Quite a bit,Quite a bit,A little,4,1,5,4,4.0
+P080_1,P080,6,7,7,2,7.0,7,1,7,5,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,6,1,6,4,4.0
+P080_2,P080,5,7,7,2,7.0,7,1,7,5,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,7,1,6,6,6.0
+P081_1,P081,4,7,4,3,6.0,6,3,3,3,3,I don’t want to burden someone else,A little,A little,A little,A little,A little,A moderate amount,6,1,7,6,6.0
+P081_2,P081,4,7,4,3,6.0,6,3,3,3,3,I don’t want to burden someone else,A little,A little,A little,A little,A little,A moderate amount,6,1,7,3,4.0
+P082_1,P082,2,7,7,6,7.0,7,2,6,2,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A little,7,1,7,2,3.0
+P082_2,P082,6,7,7,6,7.0,7,2,6,2,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A little,7,1,7,3,5.0
+P083_1,P083,3,7,7,2,6.75,7,5,5,1,1,,Quite a bit,A lot,A lot,A lot,A little,A moderate amount,3,4,7,6,3.0
+P083_2,P083,2,7,7,2,6.75,7,5,5,1,1,,Quite a bit,A lot,A lot,A lot,A little,A little,2,5,7,4,6.0
+P084_1,P084,5,7,7,5,6.75,7,3,7,4,7,AI feels less judgmental than asking a person,A great deal,A lot,A lot,A great deal,Quite a bit,A great deal,4,6,7,4,5.0
+P084_2,P084,7,7,7,5,6.75,7,3,7,4,7,AI feels less judgmental than asking a person,A great deal,A lot,A lot,A great deal,Quite a bit,A lot,4,5,7,4,3.0
+P085_1,P085,7,6,4,4,7.0,7,5,5,5,2,,Quite a bit,A great deal,A lot,A moderate amount,Quite a bit,None at all,6,1,7,7,7.0
+P085_2,P085,4,6,4,4,7.0,7,5,5,5,2,,Quite a bit,A great deal,A lot,A moderate amount,Quite a bit,A lot,4,6,7,5,7.0
+P086_1,P086,5,5,6,4,7.0,7,7,4,2,3,"AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,Quite a bit,A lot,6,1,6,4,5.0
+P086_2,P086,4,5,6,4,7.0,7,7,4,2,3,"AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,Quite a bit,A moderate amount,6,2,6,6,6.0
+P087_1,P087,5,4,5,3,6.0,6,6,6,3,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",Quite a bit,A lot,A moderate amount,Quite a bit,A moderate amount,A moderate amount,7,2,5,6,6.0
+P087_2,P087,5,4,5,3,6.0,6,6,6,3,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",Quite a bit,A lot,A moderate amount,Quite a bit,A moderate amount,A lot,7,2,5,6,3.0
+P088_1,P088,4,7,2,2,6.25,7,5,7,1,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A lot,A moderate amount,Quite a bit,A great deal,A lot,A great deal,4,1,7,3,3.0
+P088_2,P088,5,7,2,2,6.25,7,5,7,1,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A lot,A moderate amount,Quite a bit,A great deal,A lot,A great deal,7,1,7,5,1.0
+P089_1,P089,4,7,7,7,7.0,7,5,7,2,1,,A great deal,A great deal,A great deal,A great deal,A lot,A lot,7,1,7,6,5.0
+P089_2,P089,5,7,7,7,7.0,7,5,7,2,1,,A great deal,A great deal,A great deal,A great deal,A lot,A great deal,7,1,7,3,2.0
+P090_1,P090,4,3,4,3,4.5,4,7,2,1,1,,A great deal,A great deal,A moderate amount,Quite a bit,A moderate amount,A moderate amount,4,1,4,3,4.0
+P090_2,P090,7,3,4,3,4.5,4,7,2,1,1,,A great deal,A great deal,A moderate amount,Quite a bit,A moderate amount,None at all,7,2,4,4,2.0
+P091_1,P091,4,7,3,3,5.5,7,2,5,4,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A little,6,4,7,4,1.0
+P091_2,P091,7,7,3,3,5.5,7,2,5,4,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,None at all,4,4,7,1,3.0
+P092_1,P092,4,6,6,5,6.0,6,4,5,6,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,A moderate amount,A lot,6,1,5,2,4.0
+P092_2,P092,4,6,6,5,6.0,6,4,5,6,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,A moderate amount,A lot,5,1,5,4,2.0
+P093_1,P093,7,5,5,6,5.75,5,4,5,6,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,Quite a bit,A lot,A little,A moderate amount,4,4,4,7,6.0
+P093_2,P093,7,5,5,6,5.75,5,4,5,6,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,Quite a bit,A lot,A little,A great deal,7,4,4,4,7.0
+P094_1,P094,2,5,7,3,6.25,5,6,6,2,2,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,6,1,4,4,3.0
+P094_2,P094,4,5,7,3,6.25,5,6,6,2,2,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,7,1,4,4,4.0
+P095_1,P095,3,7,6,4,7.0,7,4,6,4,1,,A lot,Quite a bit,Quite a bit,Quite a bit,A moderate amount,A little,4,6,7,3,5.0
+P095_2,P095,4,7,6,4,7.0,7,4,6,4,1,,A lot,Quite a bit,Quite a bit,Quite a bit,A moderate amount,A moderate amount,6,1,7,7,5.0
+P096_1,P096,3,7,5,4,7.0,7,5,5,2,3,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A moderate amount,Quite a bit,A lot,A great deal,A lot,A great deal,4,3,7,2,2.0
+P096_2,P096,2,7,5,4,7.0,7,5,5,2,3,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A moderate amount,Quite a bit,A lot,A great deal,A lot,A great deal,3,4,7,2,3.0
+P097_1,P097,4,5,3,5,6.0,6,6,3,3,2,,A lot,Quite a bit,Quite a bit,A lot,A lot,A little,4,3,4,6,4.0
+P097_2,P097,4,5,3,5,6.0,6,6,3,3,2,,A lot,Quite a bit,Quite a bit,A lot,A lot,None at all,4,5,4,3,2.0
+P098_1,P098,4,7,4,4,7.0,7,3,1,3,1,I want an objective or neutral view,A great deal,A lot,A great deal,A great deal,A moderate amount,A great deal,7,1,7,2,4.0
+P098_2,P098,4,7,4,4,7.0,7,3,1,3,1,I want an objective or neutral view,A great deal,A lot,A great deal,A great deal,A moderate amount,A great deal,7,1,7,4,3.0
+P099_1,P099,1,7,4,4,7.0,7,5,5,1,1,,A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,4,2,4,1,3.0
+P099_2,P099,4,7,4,4,7.0,7,5,5,1,1,,A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,3,5,4,1,2.0
+P100_1,P100,2,7,7,6,7.0,7,5,5,5,3,,A great deal,A great deal,A great deal,A great deal,A lot,A lot,4,6,7,4,6.0
+P100_2,P100,2,7,7,6,7.0,7,5,5,5,3,,A great deal,A great deal,A great deal,A great deal,A lot,A moderate amount,6,7,7,3,5.0
+P101_1,P101,1,5,5,6,6.25,6,2,7,4,3,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A lot,A great deal,A lot,A moderate amount,6,2,6,6,4.0
+P101_2,P101,1,5,5,6,6.25,6,2,7,4,3,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A lot,A great deal,A lot,A lot,5,2,6,7,7.0
+P102_1,P102,6,4,3,6,2.0,2,7,6,4,3,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A great deal,A lot,A lot,None at all,6,1,6,5,1.0
+P102_2,P102,4,4,3,6,2.0,2,7,6,4,3,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A great deal,A lot,A lot,A great deal,4,1,6,5,2.0
+P103_1,P103,3,6,5,3,6.75,7,6,6,2,2,,A moderate amount,A great deal,A lot,A lot,A great deal,A great deal,7,2,7,4,4.0
+P103_2,P103,5,6,5,3,6.75,7,6,6,2,2,,A moderate amount,A great deal,A lot,A lot,A great deal,A lot,7,4,7,2,3.0
+P104_1,P104,6,4,5,3,5.25,6,5,5,4,3,AI is available at any time,A lot,A lot,Quite a bit,A lot,A lot,A lot,6,1,7,5,6.0
+P104_2,P104,3,4,5,3,5.25,6,5,5,4,3,AI is available at any time,A lot,A lot,Quite a bit,A lot,A lot,A moderate amount,3,3,7,4,3.0
+P105_1,P105,3,6,6,2,6.5,7,2,6,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,Quite a bit,A lot,3,3,4,7,4.0
+P105_2,P105,2,6,6,2,6.5,7,2,6,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,Quite a bit,A lot,3,3,4,4,3.0
+P106_1,P106,4,4,5,4,6.0,5,7,5,1,1,AI is available at any time,A great deal,A great deal,A great deal,A great deal,A lot,A moderate amount,4,3,7,4,5.0
+P106_2,P106,7,4,5,4,6.0,5,7,5,1,1,AI is available at any time,A great deal,A great deal,A great deal,A great deal,A lot,A lot,6,1,7,7,4.0
+P107_1,P107,6,2,2,6,5.25,6,3,5,2,5,,A lot,A little,Quite a bit,A lot,A little,A little,4,1,4,7,4.0
+P107_2,P107,4,2,2,6,5.25,6,3,5,2,5,,A lot,A little,Quite a bit,A lot,A little,A moderate amount,4,1,4,4,4.0
+P108_1,P108,5,5,5,4,7.0,6,6,3,2,4,,A lot,A great deal,A great deal,A lot,Quite a bit,A moderate amount,7,4,5,4,4.0
+P108_2,P108,3,5,5,4,7.0,6,6,3,2,4,,A lot,A great deal,A great deal,A lot,Quite a bit,A little,7,4,5,7,4.0
+P109_1,P109,4,3,5,2,4.75,5,5,4,1,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",Quite a bit,A lot,A great deal,Quite a bit,Quite a bit,A lot,4,4,4,5,4.0
+P109_2,P109,5,3,5,2,4.75,5,5,4,1,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",Quite a bit,A lot,A great deal,Quite a bit,Quite a bit,A moderate amount,6,2,4,4,3.0
+P110_1,P110,4,6,3,4,6.25,7,5,6,2,3,"AI is available at any time,I want an objective or neutral view",A moderate amount,A lot,A lot,A great deal,A moderate amount,A lot,4,2,4,5,6.0
+P110_2,P110,4,6,3,4,6.25,7,5,6,2,3,"AI is available at any time,I want an objective or neutral view",A moderate amount,A lot,A lot,A great deal,A moderate amount,A lot,4,3,4,3,4.0
+P111_1,P111,6,7,7,3,7.0,7,5,5,6,1,,A great deal,A great deal,Not at all,A great deal,A moderate amount,A moderate amount,7,1,7,6,4.0
+P111_2,P111,7,7,7,3,7.0,7,5,5,6,1,,A great deal,A great deal,Not at all,A great deal,A moderate amount,A lot,7,1,7,5,7.0
+P112_1,P112,4,6,5,4,6.0,6,6,5,5,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A great deal,Quite a bit,A lot,A lot,A moderate amount,5,1,7,3,4.0
+P112_2,P112,3,6,5,4,6.0,6,6,5,5,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A great deal,Quite a bit,A lot,A lot,A little,5,2,7,6,7.0
+P113_1,P113,3,7,6,6,6.25,7,1,2,1,2,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A little,3,3,4,2,1.0
+P113_2,P113,6,7,6,6,6.25,7,1,2,1,2,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,4,4,4,7,3.0
+P114_1,P114,6,5,6,5,5.5,6,4,3,2,6,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,Quite a bit,A lot,A moderate amount,A little,5,1,4,3,4.0
+P114_2,P114,6,5,6,5,5.5,6,4,3,2,6,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,Quite a bit,A lot,A moderate amount,A moderate amount,7,1,4,5,3.0
+P115_1,P115,6,6,4,5,5.0,4,3,3,3,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A moderate amount,A little,A little,A moderate amount,A moderate amount,A lot,4,5,6,4,6.0
+P115_2,P115,6,6,4,5,5.0,4,3,3,3,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A moderate amount,A little,A little,A moderate amount,A moderate amount,A moderate amount,2,6,6,5,7.0
+P116_1,P116,7,4,5,3,5.75,5,6,6,3,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,Quite a bit,A lot,Quite a bit,A moderate amount,4,3,4,5,1.0
+P116_2,P116,6,4,5,3,5.75,5,6,6,3,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,Quite a bit,A lot,Quite a bit,A lot,4,5,4,5,3.0
+P117_1,P117,6,5,6,3,6.0,6,5,3,6,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A lot,4,3,3,4,4.0
+P117_2,P117,5,5,6,3,6.0,6,5,3,6,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A lot,3,5,3,4,3.0
+P118_1,P118,6,2,3,2,4.25,5,4,6,6,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A moderate amount,A moderate amount,A moderate amount,A moderate amount,A moderate amount,A little,7,1,4,7,5.0
+P118_2,P118,7,2,3,2,4.25,5,4,6,6,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A moderate amount,A moderate amount,A moderate amount,A moderate amount,A moderate amount,A little,7,1,4,7,6.0
+P119_1,P119,4,4,6,2,5.75,6,6,7,5,1,,A lot,Quite a bit,A moderate amount,A great deal,A moderate amount,A great deal,4,4,3,5,3.0
+P119_2,P119,3,4,6,2,5.75,6,6,7,5,1,,A lot,Quite a bit,A moderate amount,A great deal,A moderate amount,A moderate amount,4,4,3,6,3.0
+P120_1,P120,2,7,7,6,7.0,7,1,5,5,1,,A great deal,A lot,Quite a bit,A great deal,A little,A little,6,5,7,5,2.0
+P120_2,P120,2,7,7,6,7.0,7,1,5,5,1,,A great deal,A lot,Quite a bit,A great deal,A little,A moderate amount,2,7,7,1,3.0
+P121_1,P121,3,7,6,3,6.0,7,5,6,4,4,"AI feels less judgmental than asking a person,AI is available at any time",A lot,A great deal,A great deal,A lot,A lot,A little,4,2,4,5,5.0
+P121_2,P121,3,7,6,3,6.0,7,5,6,4,4,"AI feels less judgmental than asking a person,AI is available at any time",A lot,A great deal,A great deal,A lot,A lot,A little,7,1,4,3,3.0
+P122_1,P122,3,4,6,6,6.0,6,4,5,4,4,AI is available at any time,A moderate amount,A lot,A moderate amount,Quite a bit,A moderate amount,A little,5,1,7,2,3.0
+P122_2,P122,4,4,6,6,6.0,6,4,5,4,4,AI is available at any time,A moderate amount,A lot,A moderate amount,Quite a bit,A moderate amount,A moderate amount,3,3,7,1,4.0
+P123_1,P123,5,7,6,4,6.5,6,3,5,3,4,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A lot,Quite a bit,Quite a bit,A moderate amount,Very little,A lot,5,3,7,3,4.0
+P123_2,P123,5,7,6,4,6.5,6,3,5,3,4,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A lot,Quite a bit,Quite a bit,A moderate amount,Very little,A moderate amount,4,5,7,4,5.0
+P124_1,P124,2,6,6,5,6.5,6,2,2,3,1,,A great deal,A moderate amount,A moderate amount,A lot,A little,A little,7,1,7,4,3.0
+P124_2,P124,3,6,6,5,6.5,6,2,2,3,1,,A great deal,A moderate amount,A moderate amount,A lot,A little,A lot,7,1,7,4,7.0
+P125_1,P125,6,6,6,5,7.0,7,1,1,4,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",Quite a bit,A lot,A lot,A lot,A lot,A moderate amount,6,4,3,6,4.0
+P125_2,P125,6,6,6,5,7.0,7,1,1,4,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",Quite a bit,A lot,A lot,A lot,A lot,A little,7,4,3,5,6.0
+P126_1,P126,2,6,6,3,6.5,6,6,6,6,6,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A lot,3,6,7,3,4.0
+P126_2,P126,7,6,6,3,6.5,6,6,6,6,6,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A moderate amount,7,1,7,7,7.0
+P127_1,P127,6,7,5,4,5.5,7,1,4,5,1,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A moderate amount,A great deal,A lot,Quite a bit,A little,5,5,3,7,7.0
+P127_2,P127,6,7,5,4,5.5,7,1,4,5,1,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A moderate amount,A great deal,A lot,Quite a bit,A moderate amount,5,5,3,5,7.0
+P128_1,P128,2,5,6,5,7.0,7,7,3,3,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A lot,A great deal,A lot,Very little,A moderate amount,4,2,5,3,3.0
+P128_2,P128,6,5,6,5,7.0,7,7,3,3,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A lot,A great deal,A lot,Very little,A little,7,1,5,7,7.0
+P129_1,P129,7,7,7,7,7.0,7,1,1,7,4,,Very little,A little,A little,Quite a bit,Not at all,None at all,7,1,7,3,7.0
+P129_2,P129,4,7,7,7,7.0,7,1,1,7,4,,Very little,A little,A little,Quite a bit,Not at all,A little,5,2,7,6,4.0
+P130_1,P130,6,7,7,7,6.0,7,5,2,1,2,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",A little,A great deal,A great deal,A great deal,A great deal,A little,4,4,7,1,4.0
+P130_2,P130,6,7,7,7,6.0,7,5,2,1,2,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",A little,A great deal,A great deal,A great deal,A great deal,A little,4,5,7,4,6.0
+P131_1,P131,7,6,4,7,7.0,7,4,6,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,7,2,6,1,7.0
+P131_2,P131,2,6,4,7,7.0,7,4,6,6,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,3,3,6,3,4.0
+P132_1,P132,3,6,7,4,6.75,7,5,7,6,5,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A lot,Quite a bit,A moderate amount,A moderate amount,Quite a bit,A great deal,6,2,5,3,1.0
+P132_2,P132,7,6,7,4,6.75,7,5,7,6,5,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A lot,Quite a bit,A moderate amount,A moderate amount,Quite a bit,None at all,7,1,5,7,5.0
+P133_1,P133,7,3,4,5,6.0,6,7,1,3,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A great deal,Quite a bit,A lot,A lot,A little,6,1,3,4,4.0
+P133_2,P133,3,3,4,5,6.0,6,7,1,3,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A great deal,Quite a bit,A lot,A lot,A lot,3,7,3,5,5.0
+P134_1,P134,4,6,5,5,6.0,7,6,2,2,1,,A lot,Quite a bit,A lot,A lot,Quite a bit,A moderate amount,6,2,6,4,4.0
+P134_2,P134,5,6,5,5,6.0,7,6,2,2,1,,A lot,Quite a bit,A lot,A lot,Quite a bit,A lot,6,3,6,6,7.0
+P135_1,P135,4,7,7,4,6.0,7,2,7,1,5,"AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A little,7,1,6,6,2.0
+P135_2,P135,4,7,7,4,6.0,7,2,7,1,5,"AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A little,7,1,6,3,7.0
+P136_1,P136,3,7,6,4,7.0,7,6,5,1,3,,A lot,A lot,A lot,A lot,A moderate amount,A little,5,4,7,4,5.0
+P136_2,P136,3,7,6,4,7.0,7,6,5,1,3,,A lot,A lot,A lot,A lot,A moderate amount,A little,7,2,7,3,4.0
+P137_1,P137,4,5,5,7,6.25,7,3,7,5,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A lot,A lot,A great deal,Quite a bit,A great deal,4,3,5,4,5.0
+P137_2,P137,1,5,5,7,6.25,7,3,7,5,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A lot,A lot,A great deal,Quite a bit,A great deal,1,7,5,2,1.0
+P138_1,P138,3,6,5,5,6.0,6,2,3,3,1,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,Quite a bit,A moderate amount,A little,A moderate amount,2,4,4,3,2.0
+P138_2,P138,5,6,5,5,6.0,6,2,3,3,1,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,Quite a bit,A moderate amount,A little,A lot,5,5,4,4,5.0
+P139_1,P139,7,7,6,6,7.0,7,2,2,5,1,,A great deal,A great deal,A moderate amount,A little,Very little,None at all,6,2,7,6,4.0
+P139_2,P139,7,7,6,6,7.0,7,2,2,5,1,,A great deal,A great deal,A moderate amount,A little,Very little,None at all,7,1,7,6,4.0
+P140_1,P140,6,6,4,4,6.0,7,6,6,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,Quite a bit,A lot,A lot,A lot,A lot,5,1,6,3,4.0
+P140_2,P140,6,6,4,4,6.0,7,6,6,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,Quite a bit,A lot,A lot,A lot,A moderate amount,7,2,6,4,2.0
+P141_1,P141,4,7,7,5,7.0,7,3,1,6,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,4,2,5,5,4.0
+P141_2,P141,3,7,7,5,7.0,7,3,1,6,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,4,3,5,4,4.0
+P142_1,P142,5,5,6,5,5.75,6,4,6,4,4,AI is available at any time,A lot,A lot,A lot,A lot,A lot,A little,6,4,5,6,4.0
+P142_2,P142,5,5,6,5,5.75,6,4,6,4,4,AI is available at any time,A lot,A lot,A lot,A lot,A lot,A moderate amount,6,4,5,7,5.0
+P143_1,P143,4,6,3,6,6.0,7,5,5,2,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A little,A great deal,4,5,4,4,7.0
+P143_2,P143,6,6,3,6,6.0,7,5,5,2,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A little,A little,6,2,4,6,3.0
+P144_1,P144,5,7,6,4,7.0,7,3,2,1,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A moderate amount,A lot,A great deal,A lot,A moderate amount,None at all,4,3,7,3,6.0
+P144_2,P144,2,7,6,4,7.0,7,3,2,1,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A moderate amount,A lot,A great deal,A lot,A moderate amount,A moderate amount,5,1,7,5,6.0
+P145_1,P145,2,2,3,2,2.5,2,6,6,2,2,I want an objective or neutral view,A lot,A lot,A moderate amount,A lot,A lot,A little,4,2,3,3,3.0
+P145_2,P145,2,2,3,2,2.5,2,6,6,2,2,I want an objective or neutral view,A lot,A lot,A moderate amount,A lot,A lot,A little,6,4,3,4,4.0
+P146_1,P146,1,7,7,4,7.0,7,1,4,6,4,"I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A moderate amount,A great deal,4,5,1,6,3.0
+P146_2,P146,7,7,7,4,7.0,7,1,4,6,4,"I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A moderate amount,A moderate amount,7,1,1,7,6.0
+P147_1,P147,3,3,3,5,5.0,5,7,6,6,4,"AI is available at any time,I feel understood by AI,I want an objective or neutral view",A lot,A great deal,Quite a bit,Quite a bit,A moderate amount,A moderate amount,6,5,2,5,4.0
+P147_2,P147,3,3,3,5,5.0,5,7,6,6,4,"AI is available at any time,I feel understood by AI,I want an objective or neutral view",A lot,A great deal,Quite a bit,Quite a bit,A moderate amount,A lot,6,5,2,3,4.0
+P148_1,P148,4,5,7,6,7.0,7,5,5,3,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,6,4,6,6,4.0
+P148_2,P148,4,5,7,6,7.0,7,5,5,3,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,5,4,6,4,6.0
+P149_1,P149,5,6,4,3,6.75,7,4,4,4,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A great deal,Quite a bit,A lot,A moderate amount,A lot,4,4,6,5,7.0
+P149_2,P149,6,6,4,3,6.75,7,4,4,4,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A great deal,Quite a bit,A lot,A moderate amount,A great deal,4,4,6,3,7.0
+P150_1,P150,5,2,1,6,4.5,5,1,2,1,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking",Very little,Very little,A moderate amount,Not at all,Not at all,A lot,2,7,2,4,4.0
+P150_2,P150,6,2,1,6,4.5,5,1,2,1,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking",Very little,Very little,A moderate amount,Not at all,Not at all,A lot,1,7,2,2,3.0
+P151_1,P151,5,7,5,5,7.0,7,2,4,2,2,I want an objective or neutral view,Quite a bit,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A little,7,2,7,6,4.0
+P151_2,P151,5,7,5,5,7.0,7,2,4,2,2,I want an objective or neutral view,Quite a bit,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A little,5,2,7,4,3.0
+P152_1,P152,5,6,6,3,6.0,6,2,6,6,6,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A moderate amount,3,2,7,6,5.0
+P152_2,P152,5,6,6,3,6.0,6,2,6,6,6,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A moderate amount,3,2,7,3,2.0
+P153_1,P153,6,5,7,4,7.0,6,6,7,6,1,,A great deal,A great deal,A great deal,A great deal,A great deal,A lot,7,1,2,6,4.0
+P153_2,P153,6,5,7,4,7.0,6,6,7,6,1,,A great deal,A great deal,A great deal,A great deal,A great deal,A lot,7,1,2,1,5.0
+P154_1,P154,2,7,7,7,7.0,7,1,1,1,1,,Quite a bit,Quite a bit,A lot,A great deal,A lot,A great deal,6,3,7,3,5.0
+P154_2,P154,2,7,7,7,7.0,7,1,1,1,1,,Quite a bit,Quite a bit,A lot,A great deal,A lot,A great deal,5,3,7,4,5.0
+P155_1,P155,2,7,6,2,6.5,7,3,5,1,4,,A great deal,A great deal,A moderate amount,A moderate amount,Very little,A great deal,6,4,4,3,4.0
+P155_2,P155,1,7,6,2,6.5,7,3,5,1,4,,A great deal,A great deal,A moderate amount,A moderate amount,Very little,A little,4,6,4,3,3.0
+P156_1,P156,7,5,6,7,7.0,7,5,5,1,5,"AI feels less judgmental than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,7,1,7,6,5.0
+P156_2,P156,4,5,6,7,7.0,7,5,5,1,5,"AI feels less judgmental than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A little,6,1,7,3,2.0
+P157_1,P157,7,7,6,6,7.0,6,3,7,6,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A great deal,A lot,A lot,A lot,A great deal,6,1,7,5,6.0
+P157_2,P157,7,7,6,6,7.0,6,3,7,6,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A great deal,A lot,A lot,A lot,A great deal,6,1,7,7,4.0
+P158_1,P158,4,7,5,3,5.75,7,2,5,1,2,,A lot,A lot,A lot,A lot,A lot,A little,7,7,7,7,4.0
+P158_2,P158,6,7,5,3,5.75,7,2,5,1,2,,A lot,A lot,A lot,A lot,A lot,A little,7,1,7,5,7.0
+P159_1,P159,4,7,6,4,6.5,7,3,7,1,6,AI is available at any time,A great deal,A lot,Quite a bit,A lot,A lot,A moderate amount,5,3,6,5,4.0
+P159_2,P159,1,7,6,4,6.5,7,3,7,1,6,AI is available at any time,A great deal,A lot,Quite a bit,A lot,A lot,A great deal,3,4,6,6,2.0
+P160_1,P160,5,4,5,2,5.75,6,6,6,3,5,I want an objective or neutral view,A lot,Quite a bit,A lot,Quite a bit,A moderate amount,A moderate amount,6,1,7,7,6.0
+P160_2,P160,5,4,5,2,5.75,6,6,6,3,5,I want an objective or neutral view,A lot,Quite a bit,A lot,Quite a bit,A moderate amount,A little,5,1,7,3,2.0
+P161_1,P161,5,7,5,3,6.0,7,5,7,5,2,,Quite a bit,Quite a bit,A little,Quite a bit,Quite a bit,A lot,5,3,5,3,4.0
+P161_2,P161,6,7,5,3,6.0,7,5,7,5,2,,Quite a bit,Quite a bit,A little,Quite a bit,Quite a bit,A little,7,1,5,4,7.0
+P162_1,P162,7,7,6,3,6.25,7,4,6,3,5,AI feels less judgmental than asking a person,A moderate amount,A moderate amount,A little,A lot,A moderate amount,A little,6,5,6,4,7.0
+P162_2,P162,4,7,6,3,6.25,7,4,6,3,5,AI feels less judgmental than asking a person,A moderate amount,A moderate amount,A little,A lot,A moderate amount,None at all,7,1,6,1,5.0
+P163_1,P163,5,2,3,6,3.0,2,6,4,1,3,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A moderate amount,A lot,A moderate amount,Quite a bit,Quite a bit,A moderate amount,4,3,4,4,4.0
+P163_2,P163,6,2,3,6,3.0,2,6,4,1,3,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,AI is available at any time",A moderate amount,A lot,A moderate amount,Quite a bit,Quite a bit,A moderate amount,4,4,4,6,4.0
+P164_1,P164,4,7,7,5,7.0,7,1,4,2,2,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,4,2,7,4,5.0
+P164_2,P164,4,7,7,5,7.0,7,1,4,2,2,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,4,2,7,3,1.0
+P165_1,P165,7,7,7,2,6.5,7,5,6,6,1,,A great deal,Quite a bit,Quite a bit,Quite a bit,A little,A great deal,7,2,7,6,4.0
+P165_2,P165,6,7,7,2,6.5,7,5,6,6,1,,A great deal,Quite a bit,Quite a bit,Quite a bit,A little,A lot,6,3,7,7,1.0
+P166_1,P166,5,6,4,4,6.5,7,5,6,6,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,Quite a bit,A lot,A lot,A lot,1,7,4,2,3.0
+P166_2,P166,3,6,4,4,6.5,7,5,6,6,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,Quite a bit,A lot,A lot,A great deal,4,4,4,4,2.0
+P167_1,P167,2,7,7,5,6.75,7,6,6,4,2,,A lot,A lot,Quite a bit,A great deal,A lot,A little,5,3,7,5,4.0
+P167_2,P167,4,7,7,5,6.75,7,6,6,4,2,,A lot,A lot,Quite a bit,A great deal,A lot,A lot,7,2,7,4,7.0
+P168_1,P168,4,6,6,4,7.0,6,5,6,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A moderate amount,4,4,4,5,5.0
+P168_2,P168,2,6,6,4,7.0,6,5,6,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A lot,4,6,4,2,4.0
+P169_1,P169,5,6,7,7,7.0,7,3,7,3,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,A lot,A great deal,A lot,A little,6,1,6,5,4.0
+P169_2,P169,7,6,7,7,7.0,7,3,7,3,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,A lot,A great deal,A lot,A moderate amount,7,1,6,7,6.0
+P170_1,P170,4,7,7,4,5.75,7,1,6,5,2,"AI is available at any time,I want an objective or neutral view",A great deal,A lot,A moderate amount,Quite a bit,A little,A little,7,2,4,4,4.0
+P170_2,P170,7,7,7,4,5.75,7,1,6,5,2,"AI is available at any time,I want an objective or neutral view",A great deal,A lot,A moderate amount,Quite a bit,A little,None at all,7,1,4,4,4.0
+P171_1,P171,5,5,6,2,5.5,6,5,6,3,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else",A lot,Quite a bit,A lot,Quite a bit,A lot,A moderate amount,4,3,4,3,1.0
+P171_2,P171,4,5,6,2,5.5,6,5,6,3,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else",A lot,Quite a bit,A lot,Quite a bit,A lot,A little,4,1,4,7,7.0
+P172_1,P172,7,5,5,7,5.0,5,7,2,1,3,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I don’t have someone I feel comfortable asking",A great deal,A lot,Quite a bit,A great deal,A great deal,A little,6,3,3,4,5.0
+P172_2,P172,4,5,5,7,5.0,5,7,2,1,3,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I don’t have someone I feel comfortable asking",A great deal,A lot,Quite a bit,A great deal,A great deal,A great deal,4,3,3,3,2.0
+P173_1,P173,7,7,7,7,7.0,7,1,2,4,4,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,A great deal,A great deal,6,1,6,2,3.0
+P173_2,P173,7,7,7,7,7.0,7,1,2,4,4,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,A great deal,A great deal,7,6,6,6,6.0
+P174_1,P174,3,6,6,5,6.25,7,2,3,2,5,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A great deal,A lot,A great deal,Quite a bit,A little,5,3,6,3,5.0
+P174_2,P174,2,6,6,5,6.25,7,2,3,2,5,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A lot,A great deal,A lot,A great deal,Quite a bit,A lot,6,3,6,5,4.0
+P175_1,P175,7,6,5,6,6.0,6,5,6,7,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I feel understood by AI",Quite a bit,A lot,A lot,A great deal,A lot,A lot,7,1,4,7,6.0
+P175_2,P175,7,6,5,6,6.0,6,5,6,7,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I feel understood by AI",Quite a bit,A lot,A lot,A great deal,A lot,A lot,6,6,4,6,6.0
+P176_1,P176,4,5,6,5,7.0,7,6,6,5,1,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A lot,Quite a bit,A lot,A lot,A lot,3,3,7,1,4.0
+P176_2,P176,4,5,6,5,7.0,7,6,6,5,1,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A lot,Quite a bit,A lot,A lot,A little,3,4,7,4,5.0
+P177_1,P177,5,3,4,4,5.0,6,6,5,3,7,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A moderate amount,Quite a bit,Quite a bit,A little,A little,6,2,5,4,4.0
+P177_2,P177,6,3,4,4,5.0,6,6,5,3,7,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A moderate amount,Quite a bit,Quite a bit,A little,A lot,7,1,5,6,4.0
+P178_1,P178,4,7,5,5,6.0,7,1,5,2,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A lot,4,2,6,4,2.0
+P178_2,P178,4,7,5,5,6.0,7,1,5,2,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A moderate amount,3,4,6,5,3.0
+P179_1,P179,6,5,5,5,5.75,6,3,6,5,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,A lot,A little,5,3,5,4,3.0
+P179_2,P179,5,5,5,5,5.75,6,3,6,5,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,A lot,A lot,6,5,5,7,5.0
+P180_1,P180,5,5,4,5,5.0,7,6,5,6,6,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A moderate amount,A great deal,A great deal,A lot,A little,A great deal,6,4,5,2,5.0
+P180_2,P180,5,5,4,5,5.0,7,6,5,6,6,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A moderate amount,A great deal,A great deal,A lot,A little,A great deal,6,6,5,4,4.0
+P181_1,P181,4,6,3,3,4.75,5,6,4,5,3,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,Quite a bit,A lot,Quite a bit,A little,5,3,5,1,6.0
+P181_2,P181,2,6,3,3,4.75,5,6,4,5,3,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,Quite a bit,A lot,Quite a bit,A little,4,4,5,4,2.0
+P182_1,P182,6,7,6,6,7.0,7,4,6,6,6,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A great deal,A great deal,Not at all,A great deal,A great deal,A moderate amount,6,4,7,6,6.0
+P182_2,P182,6,7,6,6,7.0,7,4,6,6,6,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A great deal,A great deal,Not at all,A great deal,A great deal,A moderate amount,6,4,7,6,5.0
+P183_1,P183,2,7,5,5,7.0,7,5,5,1,3,I don’t have someone I feel comfortable asking,A great deal,A great deal,A great deal,A great deal,Quite a bit,A moderate amount,3,5,6,3,6.0
+P183_2,P183,4,7,5,5,7.0,7,5,5,1,3,I don’t have someone I feel comfortable asking,A great deal,A great deal,A great deal,A great deal,Quite a bit,A moderate amount,4,4,6,6,6.0
+P184_1,P184,5,4,4,4,6.25,5,6,6,5,3,AI is available at any time,A lot,A lot,Quite a bit,A lot,Quite a bit,A moderate amount,4,6,7,4,5.0
+P184_2,P184,5,4,4,4,6.25,5,6,6,5,3,AI is available at any time,A lot,A lot,Quite a bit,A lot,Quite a bit,A moderate amount,6,6,7,2,5.0
+P185_1,P185,4,5,7,3,6.0,7,1,1,1,6,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A little,A little,Quite a bit,Quite a bit,A lot,4,3,6,6,6.0
+P185_2,P185,1,5,7,3,6.0,7,1,1,1,6,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A little,A little,Quite a bit,Quite a bit,A lot,4,4,6,5,3.0
+P186_1,P186,2,6,6,6,6.0,7,4,3,2,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,Quite a bit,A little,A lot,A moderate amount,A lot,3,3,6,5,4.0
+P186_2,P186,3,6,6,6,6.0,7,4,3,2,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,Quite a bit,A little,A lot,A moderate amount,A lot,5,2,6,2,6.0
+P187_1,P187,5,7,6,6,7.0,7,3,2,1,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A great deal,A lot,A lot,A great deal,A lot,5,6,7,3,5.0
+P187_2,P187,2,7,6,6,7.0,7,3,2,1,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A great deal,A lot,A lot,A great deal,A great deal,2,5,7,2,2.0
+P188_1,P188,5,4,1,2,4.0,2,6,2,1,3,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A great deal,A great deal,Very little,Quite a bit,A great deal,5,2,5,4,4.0
+P188_2,P188,4,4,1,2,4.0,2,6,2,1,3,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A great deal,A great deal,Very little,Quite a bit,A little,4,2,5,4,5.0
+P189_1,P189,4,7,4,4,4.0,6,1,4,4,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A moderate amount,A moderate amount,A moderate amount,A moderate amount,A moderate amount,A moderate amount,5,4,6,6,4.0
+P189_2,P189,4,7,4,4,4.0,6,1,4,4,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A moderate amount,A moderate amount,A moderate amount,A moderate amount,A moderate amount,A moderate amount,3,4,6,4,2.0
+P190_1,P190,5,7,6,2,7.0,7,2,2,2,2,AI feels less judgmental than asking a person,Very little,Quite a bit,A moderate amount,A moderate amount,A moderate amount,A moderate amount,6,3,7,5,7.0
+P190_2,P190,5,7,6,2,7.0,7,2,2,2,2,AI feels less judgmental than asking a person,Very little,Quite a bit,A moderate amount,A moderate amount,A moderate amount,A lot,5,4,7,4,5.0
+P191_1,P191,7,7,7,7,7.0,7,1,6,6,1,,A great deal,A great deal,A great deal,A great deal,A great deal,None at all,7,1,7,5,7.0
+P191_2,P191,7,7,7,7,7.0,7,1,6,6,1,,A great deal,A great deal,A great deal,A great deal,A great deal,None at all,6,1,7,7,7.0
+P192_1,P192,6,5,7,7,6.25,7,2,5,1,1,"AI is available at any time,I want an objective or neutral view",Quite a bit,A great deal,Quite a bit,A great deal,A little,A lot,3,4,4,6,4.0
+P192_2,P192,4,5,7,7,6.25,7,2,5,1,1,"AI is available at any time,I want an objective or neutral view",Quite a bit,A great deal,Quite a bit,A great deal,A little,A moderate amount,1,7,4,3,5.0
+P193_1,P193,5,7,5,5,6.75,7,4,7,1,7,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A lot,A lot,Quite a bit,A lot,A lot,A moderate amount,6,1,7,4,5.0
+P193_2,P193,6,7,5,5,6.75,7,4,7,1,7,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A lot,A lot,Quite a bit,A lot,A lot,A moderate amount,7,1,7,7,6.0
+P194_1,P194,1,2,4,3,5.5,6,5,3,3,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,A moderate amount,3,2,6,4,3.0
+P194_2,P194,5,2,4,3,5.5,6,5,3,3,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,A little,7,7,6,5,4.0
+P195_1,P195,5,5,6,6,6.0,6,3,6,7,6,I want an objective or neutral view,A lot,A lot,A lot,A lot,A lot,A moderate amount,6,4,5,4,1.0
+P195_2,P195,3,5,6,6,6.0,6,3,6,7,6,I want an objective or neutral view,A lot,A lot,A lot,A lot,A lot,A great deal,4,4,5,4,3.0
+P196_1,P196,4,7,7,2,6.0,7,5,2,1,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A little,5,4,6,5,4.0
+P196_2,P196,4,7,7,2,6.0,7,5,2,1,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,A lot,A lot,A lot,A little,6,5,6,5,4.0
+P197_1,P197,6,6,7,6,6.25,7,4,7,2,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A lot,Quite a bit,A lot,A little,A moderate amount,7,1,7,4,7.0
+P197_2,P197,5,6,7,6,6.25,7,4,7,2,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A lot,Quite a bit,A lot,A little,A moderate amount,7,1,7,7,5.0
+P198_1,P198,5,7,6,6,6.25,6,2,5,6,5,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",Quite a bit,A lot,Quite a bit,A lot,A lot,A lot,6,1,4,5,7.0
+P198_2,P198,5,7,6,6,6.25,6,2,5,6,5,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",Quite a bit,A lot,Quite a bit,A lot,A lot,A lot,6,1,4,7,5.0
+P199_1,P199,1,7,6,3,6.25,7,3,7,2,6,AI feels less judgmental than asking a person,Quite a bit,A lot,A moderate amount,A great deal,A great deal,A lot,4,7,7,5,2.0
+P199_2,P199,3,7,6,3,6.25,7,3,7,2,6,AI feels less judgmental than asking a person,Quite a bit,A lot,A moderate amount,A great deal,A great deal,A moderate amount,4,7,7,2,2.0
+P200_1,P200,5,7,6,5,7.0,7,2,4,5,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,A little,3,1,7,6,4.0
+P200_2,P200,2,7,6,5,7.0,7,2,4,5,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,None at all,3,3,7,5,2.0
+P201_1,P201,5,4,5,4,5.0,6,5,7,2,6,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A great deal,A lot,A lot,Quite a bit,A little,7,1,4,4,4.0
+P201_2,P201,4,4,5,4,5.0,6,5,7,2,6,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",Quite a bit,A great deal,A lot,A lot,Quite a bit,A little,7,2,4,1,4.0
+P202_1,P202,4,6,6,4,6.0,7,4,6,6,5,I want an objective or neutral view,A lot,A lot,A lot,A lot,A lot,A great deal,7,1,5,4,4.0
+P202_2,P202,4,6,6,4,6.0,7,4,6,6,5,I want an objective or neutral view,A lot,A lot,A lot,A lot,A lot,A moderate amount,7,1,5,7,7.0
+P203_1,P203,6,6,7,6,7.0,7,5,4,2,2,,A lot,A lot,A lot,A lot,A moderate amount,A great deal,6,2,6,5,4.0
+P203_2,P203,4,6,7,6,7.0,7,5,4,2,2,,A lot,A lot,A lot,A lot,A moderate amount,A little,4,2,6,3,4.0
+P204_1,P204,1,6,4,3,5.5,7,2,1,2,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A moderate amount,A great deal,A lot,Quite a bit,A lot,6,3,7,1,3.0
+P204_2,P204,4,6,4,3,5.5,7,2,1,2,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A moderate amount,A great deal,A lot,Quite a bit,A great deal,7,1,7,7,6.0
+P205_1,P205,4,6,6,6,6.25,6,7,5,6,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A lot,A lot,A great deal,A great deal,A lot,4,1,5,4,6.0
+P205_2,P205,4,6,6,6,6.25,6,7,5,6,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A lot,A lot,A lot,A great deal,A great deal,A lot,5,1,5,5,4.0
+P206_1,P206,2,6,6,4,6.25,7,6,5,5,5,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A moderate amount,Quite a bit,A great deal,A little,A great deal,3,3,6,4,4.0
+P206_2,P206,1,6,6,4,6.25,7,6,5,5,5,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A great deal,A moderate amount,Quite a bit,A great deal,A little,A lot,4,3,6,2,4.0
+P207_1,P207,2,6,7,4,6.0,7,6,7,4,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,Quite a bit,A lot,A lot,A great deal,4,3,5,3,1.0
+P207_2,P207,4,6,7,4,6.0,7,6,7,4,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,Quite a bit,Quite a bit,A lot,A lot,A great deal,7,2,5,5,4.0
+P208_1,P208,4,4,3,5,4.0,6,4,2,2,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,6,1,6,4,3.0
+P208_2,P208,6,4,3,5,4.0,6,4,2,2,6,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A great deal,A lot,6,1,6,7,5.0
+P209_1,P209,7,7,7,3,7.0,7,5,5,6,7,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A little,5,4,7,4,7.0
+P209_2,P209,4,7,7,3,7.0,7,5,5,6,7,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A little,5,4,7,3,5.0
+P210_1,P210,6,5,5,5,4.5,6,2,6,2,4,,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A moderate amount,A lot,7,2,5,5,7.0
+P210_2,P210,6,5,5,5,4.5,6,2,6,2,4,,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A moderate amount,A lot,7,6,5,6,5.0
+P211_1,P211,1,7,7,6,6.75,7,5,7,5,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,Very little,Quite a bit,A great deal,A great deal,3,4,7,4,2.0
+P211_2,P211,5,7,7,6,6.75,7,5,7,5,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,Very little,Quite a bit,A great deal,A great deal,4,4,7,6,3.0
+P212_1,P212,6,7,7,4,5.5,6,3,6,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A little,A moderate amount,Quite a bit,A moderate amount,A moderate amount,A lot,5,5,6,2,2.0
+P212_2,P212,6,7,7,4,5.5,6,3,6,5,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A little,A moderate amount,Quite a bit,A moderate amount,A moderate amount,A lot,6,6,6,3,4.0
+P213_1,P213,6,6,6,4,6.0,6,4,5,4,5,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,I feel understood by AI",A lot,A moderate amount,Quite a bit,Quite a bit,Quite a bit,A lot,6,5,5,6,3.0
+P213_2,P213,5,6,6,4,6.0,6,4,5,4,5,"Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking,I feel understood by AI",A lot,A moderate amount,Quite a bit,Quite a bit,Quite a bit,A moderate amount,6,4,5,4,6.0
+P214_1,P214,6,4,3,4,5.5,7,2,5,5,4,AI is available at any time,A lot,A lot,Quite a bit,Quite a bit,A lot,A moderate amount,4,6,5,2,1.0
+P214_2,P214,6,4,3,4,5.5,7,2,5,5,4,AI is available at any time,A lot,A lot,Quite a bit,Quite a bit,A lot,A moderate amount,4,6,5,1,5.0
+P215_1,P215,6,7,7,7,7.0,7,6,7,6,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A great deal,6,1,7,6,5.0
+P215_2,P215,6,7,7,7,7.0,7,6,7,6,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I want an objective or neutral view",A great deal,A great deal,A great deal,A great deal,A lot,A lot,6,1,7,5,4.0
+P216_1,P216,5,3,4,5,4.75,6,5,5,2,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,Quite a bit,A lot,A great deal,A little,3,2,4,3,1.0
+P216_2,P216,4,3,4,5,4.75,6,5,5,2,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,Quite a bit,A lot,A great deal,A great deal,5,3,4,6,6.0
+P217_1,P217,7,6,6,1,7.0,7,2,4,5,5,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A great deal,A great deal,A lot,A great deal,A great deal,A great deal,4,4,6,5,5.0
+P217_2,P217,3,6,6,1,7.0,7,2,4,5,5,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A great deal,A great deal,A lot,A great deal,A great deal,A great deal,4,5,6,4,5.0
+P218_1,P218,5,6,4,6,5.25,6,1,1,6,6,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",Quite a bit,A great deal,Very little,A lot,A lot,A lot,2,6,6,4,3.0
+P218_2,P218,5,6,4,6,5.25,6,1,1,6,6,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",Quite a bit,A great deal,Very little,A lot,A lot,A little,2,6,6,5,6.0
+P219_1,P219,4,3,3,3,6.0,5,5,3,5,7,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A little,A moderate amount,Quite a bit,A lot,Quite a bit,A moderate amount,4,4,7,7,3.0
+P219_2,P219,4,3,3,3,6.0,5,5,3,5,7,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A little,A moderate amount,Quite a bit,A lot,Quite a bit,A little,4,4,7,7,6.0
+P220_1,P220,6,4,7,7,5.5,5,4,6,7,6,"AI feels less judgmental than asking a person,I don’t have someone I feel comfortable asking",Quite a bit,A lot,A lot,Quite a bit,A lot,A lot,7,4,7,5,7.0
+P220_2,P220,6,4,7,7,5.5,5,4,6,7,6,"AI feels less judgmental than asking a person,I don’t have someone I feel comfortable asking",Quite a bit,A lot,A lot,Quite a bit,A lot,A lot,6,5,7,3,6.0
+P221_1,P221,4,3,5,4,5.25,6,6,5,5,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,A great deal,Quite a bit,A lot,A moderate amount,5,2,5,6,6.0
+P221_2,P221,4,3,5,4,5.25,6,6,5,5,4,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A lot,A great deal,Quite a bit,A lot,A lot,4,6,5,5,3.0
+P222_1,P222,6,5,5,4,5.0,6,5,7,4,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,A lot,Quite a bit,A lot,7,2,5,6,7.0
+P222_2,P222,6,5,5,4,5.0,6,5,7,4,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,A lot,Quite a bit,None at all,6,2,5,6,4.0
+P223_1,P223,2,7,6,6,7.0,7,2,5,6,4,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A great deal,A great deal,A moderate amount,A great deal,A great deal,A lot,2,2,7,3,1.0
+P223_2,P223,2,7,6,6,7.0,7,2,5,6,4,"AI feels less judgmental than asking a person,AI is available at any time,I feel understood by AI",A great deal,A great deal,A moderate amount,A great deal,A great deal,A great deal,3,6,7,5,5.0
+P224_1,P224,5,3,4,7,5.25,6,2,6,6,6,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",Quite a bit,Quite a bit,Quite a bit,Quite a bit,Quite a bit,A great deal,6,5,7,6,5.0
+P224_2,P224,7,3,4,7,5.25,6,2,6,6,6,"I don’t have someone I feel comfortable asking,AI is available at any time,I want an objective or neutral view",Quite a bit,Quite a bit,Quite a bit,Quite a bit,Quite a bit,None at all,2,6,7,6,6.0
+P225_1,P225,6,6,5,6,6.0,6,1,6,6,6,I feel understood by AI,A lot,A lot,A lot,A lot,A lot,A lot,6,2,6,5,3.0
+P225_2,P225,7,6,5,6,6.0,6,1,6,6,6,I feel understood by AI,A lot,A lot,A lot,A lot,A lot,A great deal,4,5,6,4,5.0
+P226_1,P226,6,5,5,4,3.5,6,3,3,5,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A little,A moderate amount,Quite a bit,A moderate amount,A moderate amount,A lot,6,4,5,3,6.0
+P226_2,P226,6,5,5,4,3.5,6,3,3,5,4,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A little,A moderate amount,Quite a bit,A moderate amount,A moderate amount,A little,5,5,5,4,4.0
+P227_1,P227,2,5,7,4,7.0,7,6,7,7,1,,A lot,A little,A moderate amount,A great deal,A lot,A moderate amount,4,3,4,2,4.0
+P227_2,P227,1,5,7,4,7.0,7,6,7,7,1,,A lot,A little,A moderate amount,A great deal,A lot,A lot,3,3,4,3,5.0
+P228_1,P228,5,7,4,3,5.75,6,4,4,4,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A moderate amount,Quite a bit,Very little,A moderate amount,A little,A moderate amount,6,1,7,2,2.0
+P228_2,P228,6,7,4,3,5.75,6,4,4,4,6,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A moderate amount,Quite a bit,Very little,A moderate amount,A little,A little,7,1,7,7,4.0
+P229_1,P229,5,4,4,3,5.5,4,5,7,7,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",Quite a bit,A lot,A lot,A great deal,A great deal,A moderate amount,5,5,7,4,1.0
+P229_2,P229,6,4,4,3,5.5,4,5,7,7,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",Quite a bit,A lot,A lot,A great deal,A great deal,A great deal,5,7,7,1,4.0
+P230_1,P230,4,6,7,7,6.75,7,1,2,3,2,I want an objective or neutral view,A great deal,A great deal,A lot,A great deal,A great deal,A lot,5,2,6,4,5.0
+P230_2,P230,3,6,7,7,6.75,7,1,2,3,2,I want an objective or neutral view,A great deal,A great deal,A lot,A great deal,A great deal,A lot,2,6,6,6,2.0
+P231_1,P231,6,5,5,2,5.75,7,4,5,6,3,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A moderate amount,Quite a bit,A moderate amount,A lot,5,4,7,2,7.0
+P231_2,P231,4,5,5,2,5.75,7,4,5,6,3,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A lot,A great deal,A moderate amount,Quite a bit,A moderate amount,A moderate amount,5,1,7,5,7.0
+P232_1,P232,6,6,5,3,6.25,7,3,5,6,4,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",Very little,Very little,A moderate amount,Quite a bit,A lot,A lot,5,2,6,6,7.0
+P232_2,P232,3,6,5,3,6.25,7,3,5,6,4,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",Very little,Very little,A moderate amount,Quite a bit,A lot,A great deal,4,6,6,5,6.0
+P233_1,P233,3,7,5,4,5.75,6,6,6,3,6,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,Quite a bit,A lot,6,2,5,5,1.0
+P233_2,P233,3,7,5,4,5.75,6,6,6,3,6,"Asking AI takes less effort than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,Quite a bit,A lot,2,6,5,3,3.0
+P234_1,P234,6,4,5,4,5.75,5,6,5,6,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,Quite a bit,A lot,Quite a bit,A lot,A lot,2,5,4,5,3.0
+P234_2,P234,6,4,5,4,5.75,5,6,5,6,6,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,Quite a bit,A lot,Quite a bit,A lot,A lot,6,6,4,6,3.0
+P235_1,P235,6,6,7,4,6.75,7,2,6,5,5,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,Quite a bit,Quite a bit,A moderate amount,5,6,7,6,6.0
+P235_2,P235,6,6,7,4,6.75,7,2,6,5,5,"Asking AI takes less effort than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A lot,A lot,Quite a bit,Quite a bit,A lot,6,6,7,3,4.0
+P236_1,P236,4,6,4,4,6.5,7,4,4,5,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A great deal,A lot,A great deal,A great deal,A great deal,A moderate amount,1,3,6,1,7.0
+P236_2,P236,4,6,4,4,6.5,7,4,4,5,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t want to burden someone else",A great deal,A lot,A great deal,A great deal,A great deal,A lot,4,2,6,5,4.0
+P237_1,P237,6,7,6,4,7.0,7,2,5,5,4,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A lot,Quite a bit,Quite a bit,A great deal,A little,6,1,7,7,5.0
+P237_2,P237,6,7,6,4,7.0,7,2,5,5,4,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A lot,Quite a bit,Quite a bit,A great deal,A little,6,1,7,6,3.0
+P238_1,P238,6,4,5,4,5.75,6,7,6,7,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking",A lot,Quite a bit,A lot,A great deal,A lot,A lot,5,3,6,5,3.0
+P238_2,P238,4,4,5,4,5.75,6,7,6,7,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I don’t have someone I feel comfortable asking",A lot,Quite a bit,A lot,A great deal,A lot,A moderate amount,5,5,6,7,4.0
+P239_1,P239,6,6,6,7,7.0,7,2,5,3,5,"I don’t have someone I feel comfortable asking,AI is available at any time,I feel understood by AI",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,7,7,7,4,4.0
+P239_2,P239,7,6,6,7,7.0,7,2,5,3,5,"I don’t have someone I feel comfortable asking,AI is available at any time,I feel understood by AI",A great deal,A great deal,A great deal,A great deal,A great deal,A great deal,4,5,7,3,6.0
+P240_1,P240,3,7,4,4,7.0,7,2,1,4,1,I want an objective or neutral view,A great deal,A great deal,A great deal,A great deal,A great deal,A lot,7,7,6,3,4.0
+P240_2,P240,2,7,4,4,7.0,7,2,1,4,1,I want an objective or neutral view,A great deal,A great deal,A great deal,A great deal,A great deal,A lot,4,3,6,3,2.0
+P241_1,P241,5,7,7,1,6.5,7,3,5,6,5,"AI is available at any time,I want an objective or neutral view",A lot,A lot,Quite a bit,A lot,A lot,A moderate amount,5,3,7,4,7.0
+P241_2,P241,6,7,7,1,6.5,7,3,5,6,5,"AI is available at any time,I want an objective or neutral view",A lot,A lot,Quite a bit,A lot,A lot,A little,6,2,7,7,6.0
+P242_1,P242,5,3,3,2,4.75,5,5,2,1,3,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,Very little,A moderate amount,6,2,4,3,7.0
+P242_2,P242,7,3,3,2,4.75,5,5,2,1,3,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A great deal,A lot,A great deal,Very little,A moderate amount,7,1,4,6,5.0
+P243_1,P243,1,6,6,6,6.5,7,5,3,1,5,"Asking AI takes less effort than asking a person,AI is available at any time,I feel understood by AI",A great deal,A lot,A lot,A great deal,A great deal,A lot,2,5,5,2,4.0
+P243_2,P243,6,6,6,6,6.5,7,5,3,1,5,"Asking AI takes less effort than asking a person,AI is available at any time,I feel understood by AI",A great deal,A lot,A lot,A great deal,A great deal,None at all,7,1,5,7,7.0
+P244_1,P244,5,7,6,2,7.0,5,4,5,6,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I feel understood by AI",A little,Quite a bit,Quite a bit,Quite a bit,A lot,None at all,7,1,7,2,5.0
+P244_2,P244,7,7,6,2,7.0,5,4,5,6,7,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,I feel understood by AI",A little,Quite a bit,Quite a bit,Quite a bit,A lot,A great deal,7,1,7,3,2.0
+P245_1,P245,5,4,6,6,6.5,7,4,2,3,1,,A great deal,A great deal,A lot,A moderate amount,A great deal,A moderate amount,7,1,5,6,7.0
+P245_2,P245,3,4,6,6,6.5,7,4,2,3,1,,A great deal,A great deal,A lot,A moderate amount,A great deal,A lot,7,4,5,5,6.0
+P246_1,P246,5,4,7,2,5.75,7,4,6,4,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,A moderate amount,A lot,A lot,2,4,6,3,6.0
+P246_2,P246,5,4,7,2,5.75,7,4,6,4,5,"I don’t want to burden someone else,AI is available at any time,I want an objective or neutral view",A great deal,A lot,A lot,A moderate amount,A lot,A great deal,5,4,6,5,4.0
+P247_1,P247,3,6,6,5,6.0,6,2,5,5,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A lot,4,4,7,6,2.0
+P247_2,P247,5,6,6,5,6.0,6,2,5,5,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,A lot,A lot,A lot,A lot,A great deal,4,4,7,4,3.0
+P248_1,P248,4,4,7,6,7.0,7,4,2,1,2,I want an objective or neutral view,A great deal,A great deal,Not at all,A great deal,A great deal,None at all,3,4,4,6,3.0
+P248_2,P248,7,4,7,6,7.0,7,4,2,1,2,I want an objective or neutral view,A great deal,A great deal,Not at all,A great deal,A great deal,None at all,1,7,4,4,1.0
+P249_1,P249,3,3,2,5,2.5,7,3,6,6,1,I want an objective or neutral view,A great deal,A moderate amount,A lot,A lot,A lot,A lot,5,4,5,2,1.0
+P249_2,P249,3,3,2,5,2.5,7,3,6,6,1,I want an objective or neutral view,A great deal,A moderate amount,A lot,A lot,A lot,A moderate amount,7,2,5,6,6.0
+P250_1,P250,3,7,3,4,6.0,7,7,5,6,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A little,A moderate amount,A little,Very little,A moderate amount,3,3,7,1,4.0
+P250_2,P250,1,7,3,4,6.0,7,7,5,6,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A lot,A little,A moderate amount,A little,Very little,A moderate amount,3,3,7,3,6.0
+P251_1,P251,3,6,5,3,4.5,2,5,3,5,5,"I don’t have someone I feel comfortable asking,AI is available at any time,I feel understood by AI",A little,A little,Very little,A little,A little,A little,6,2,4,4,3.0
+P251_2,P251,3,6,5,3,4.5,2,5,3,5,5,"I don’t have someone I feel comfortable asking,AI is available at any time,I feel understood by AI",A little,A little,Very little,A little,A little,A little,2,3,4,6,4.0
+P252_1,P252,4,4,5,6,6.25,7,3,5,2,2,"AI feels less judgmental than asking a person,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,A lot,5,6,4,2,4.0
+P252_2,P252,6,4,5,6,6.25,7,3,5,2,2,"AI feels less judgmental than asking a person,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,A great deal,4,2,4,3,4.0
+P253_1,P253,6,7,7,6,7.0,7,6,2,2,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,Quite a bit,Quite a bit,A lot,A little,A lot,6,4,4,7,6.0
+P253_2,P253,5,7,7,6,7.0,7,6,2,2,5,"AI feels less judgmental than asking a person,AI is available at any time,I want an objective or neutral view",A great deal,Quite a bit,Quite a bit,A lot,A little,A lot,4,5,4,4,4.0
+P254_1,P254,6,6,6,3,6.5,7,2,3,6,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A moderate amount,A great deal,A lot,A great deal,A moderate amount,A little,7,1,5,6,2.0
+P254_2,P254,5,6,6,3,6.5,7,2,3,6,7,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A moderate amount,A great deal,A lot,A great deal,A moderate amount,A lot,6,2,5,6,7.0
+P255_1,P255,6,4,7,7,6.25,7,7,5,3,1,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,6,2,4,4,2.0
+P255_2,P255,6,4,7,7,6.25,7,7,5,3,1,"AI feels less judgmental than asking a person,I don’t want to burden someone else,AI is available at any time",A great deal,A great deal,A great deal,A great deal,A great deal,A moderate amount,6,1,4,5,6.0
+P256_1,P256,6,7,6,6,6.5,6,4,6,7,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,Quite a bit,A lot,A great deal,A lot,6,6,7,7,6.0
+P256_2,P256,5,7,6,6,6.5,6,4,6,7,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,Quite a bit,A lot,A great deal,A lot,6,6,7,2,5.0
+P257_1,P257,4,7,3,4,5.0,6,6,6,6,6,AI feels less judgmental than asking a person,A moderate amount,A moderate amount,A little,A little,A little,A moderate amount,2,7,7,5,4.0
+P257_2,P257,3,7,3,4,5.0,6,6,6,6,6,AI feels less judgmental than asking a person,A moderate amount,A moderate amount,A little,A little,A little,A moderate amount,1,7,7,1,4.0
+P258_1,P258,4,6,6,4,6.5,7,4,7,6,3,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,Quite a bit,A great deal,A lot,A lot,A lot,4,5,7,3,3.0
+P258_2,P258,4,6,6,4,6.5,7,4,7,6,3,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A lot,Quite a bit,A great deal,A lot,A lot,A moderate amount,5,4,7,5,7.0
+P259_1,P259,5,5,6,3,6.0,6,4,7,6,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,A moderate amount,5,4,5,6,1.0
+P259_2,P259,2,5,6,3,6.0,6,4,7,6,5,"AI feels less judgmental than asking a person,Asking AI takes less effort than asking a person,AI is available at any time",A great deal,A lot,A lot,A lot,A lot,A lot,5,5,5,1,3.0
+P260_1,P260,3,4,4,5,4.75,6,3,6,3,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A moderate amount,Quite a bit,A lot,A moderate amount,A lot,A moderate amount,5,2,4,4,6.0
+P260_2,P260,5,4,4,5,4.75,6,3,6,3,5,"AI feels less judgmental than asking a person,I don’t want to burden someone else,I want an objective or neutral view",A moderate amount,Quite a bit,A lot,A moderate amount,A lot,A lot,5,2,4,4,4.0

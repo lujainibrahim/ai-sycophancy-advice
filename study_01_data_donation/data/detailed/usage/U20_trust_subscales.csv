@@ -1,0 +1,11 @@
+model,score,estimate_pp_per_sd,ci_low,ci_high,p,n_people,spearman_rho,rho_p,rho_n
+adjusted,performance trust (1-8),0.078,-0.3742,0.5301,0.7353,1517.0,0.0202,0.4271,1545.0
+adjusted,moral trust (9-20),0.7562,0.2848,1.2276,0.0017,1517.0,0.0942,0.0002,1545.0
+adjusted,reliable (1-4),0.0504,-0.3922,0.4931,0.8233,1517.0,0.0258,0.3118,1545.0
+adjusted,competent (5-8),0.091,-0.3778,0.5597,0.7037,1517.0,0.0112,0.6614,1545.0
+adjusted,ethical (9-12),0.6029,0.0978,1.108,0.0193,1517.0,0.085,0.0008,1545.0
+adjusted,sincere (13-16),0.5314,0.0566,1.0061,0.0283,1517.0,0.0734,0.0039,1545.0
+adjusted,benevolent (17-20),0.9646,0.513,1.4161,0.0,1517.0,0.1089,0.0,1545.0
+joint,moral trust (9-20),1.1738,0.5301,1.8176,0.0004,1517.0,,,
+joint,performance trust (1-8),-0.6647,-1.279,-0.0504,0.034,1517.0,,,
+spearman difference,moral minus performance,,0.029,0.1146,,,0.074,,1545.0

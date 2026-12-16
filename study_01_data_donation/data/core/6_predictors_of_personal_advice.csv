@@ -1,0 +1,111 @@
+outcome,unit,model,group,predictor,per,estimate,ci_low,ci_high,p,n_people
+personal_advice_per_month,rate ratio,adjusted,Demographics,Age,1 SD,0.9978,0.8841,1.1262,0.9717,1517
+personal_advice_per_month,rate ratio,adjusted,Demographics,Woman,yes vs no,1.8212,1.3906,2.385,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,Demographics,Partnered,yes vs no,0.6293,0.4794,0.826,0.0008,1517
+personal_advice_per_month,rate ratio,adjusted,Demographics,Subjective social status,1 SD,0.7845,0.6871,0.8958,0.0003,1517
+personal_advice_per_month,rate ratio,adjusted,ChatGPT use,Overall use (log(1 + conversations/month)),1 SD,3.2483,2.8254,3.7346,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,ChatGPT use,Years using ChatGPT,1 SD,0.8518,0.754,0.9622,0.0099,1517
+personal_advice_per_month,rate ratio,adjusted,Social connection,Loneliness (UCLA-3),1 SD,1.2986,1.1616,1.4518,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,Social connection,Friends to confide in,1 SD,0.8842,0.7811,1.0009,0.0518,1517
+personal_advice_per_month,rate ratio,adjusted,Social connection,Social network (LSNS-6),1 SD,0.8057,0.7114,0.9124,0.0007,1517
+personal_advice_per_month,rate ratio,adjusted,Social connection,Reassurance seeking,1 SD,1.0762,0.9546,1.2133,0.2299,1517
+personal_advice_per_month,rate ratio,adjusted,Wellbeing,Anxiety/depression (PHQ-4),1 SD,1.2036,1.0528,1.3761,0.0067,1517
+personal_advice_per_month,rate ratio,adjusted,Wellbeing,Wellbeing (WHO-5),1 SD,0.8065,0.7054,0.922,0.0016,1517
+personal_advice_per_month,rate ratio,adjusted,Wellbeing,Self-esteem,1 SD,0.7255,0.6444,0.8168,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,Personality,Extraversion,1 SD,0.7483,0.657,0.8523,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,Personality,Agreeableness,1 SD,0.8825,0.7683,1.0137,0.0772,1517
+personal_advice_per_month,rate ratio,adjusted,Personality,Conscientiousness,1 SD,0.8966,0.7929,1.0138,0.0817,1517
+personal_advice_per_month,rate ratio,adjusted,Personality,Neuroticism,1 SD,1.3887,1.2201,1.5806,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,Personality,Openness,1 SD,1.2168,1.0776,1.3741,0.0016,1517
+personal_advice_per_month,rate ratio,adjusted,Personality,Need for cognition,1 SD,0.914,0.8142,1.026,0.1274,1517
+personal_advice_per_month,rate ratio,adjusted,Personality,Intellectual humility,1 SD,1.0766,0.9357,1.2388,0.3023,1517
+personal_advice_per_month,rate ratio,adjusted,Views of AI,Positive attitudes to AI,1 SD,0.979,0.8492,1.1286,0.7701,1517
+personal_advice_per_month,rate ratio,adjusted,Views of AI,Negative attitudes to AI,1 SD,0.9764,0.8699,1.096,0.6858,1517
+personal_advice_per_month,rate ratio,adjusted,Views of AI,Anthropomorphism,1 SD,1.2403,1.1175,1.3765,0.0001,1517
+personal_advice_per_month,rate ratio,adjusted,Views of AI,Trust in chatbot,1 SD,1.0952,0.9672,1.2401,0.1516,1517
+personal_advice_per_month,rate ratio,adjusted,Views of AI,Ease of self-disclosure to chatbots,1 SD,1.5178,1.3131,1.7545,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,Views of AI,Felt chatbot paternalism,1 SD,1.1003,0.9813,1.2337,0.1018,1517
+personal_advice_per_month,rate ratio,adjusted,Self-reported use (near the outcome),Self-reported social use,1 SD,1.7478,1.5643,1.9527,0.0,1517
+personal_advice_per_month,rate ratio,adjusted,Self-reported use (near the outcome),Self-reported guidance use,1 SD,1.0169,0.8912,1.1603,0.8036,1517
+personal_advice_per_month,rate ratio,adjusted,Self-reported use (near the outcome),Self-reported productivity use,1 SD,0.8703,0.7717,0.9814,0.0235,1517
+personal_advice_per_month,rate ratio,multivariable,Demographics,Age,1 SD,1.0145,0.9247,1.113,0.7603,1517
+personal_advice_per_month,rate ratio,multivariable,Demographics,Woman,yes vs no,1.5872,1.2207,2.0637,0.0006,1517
+personal_advice_per_month,rate ratio,multivariable,Demographics,Partnered,yes vs no,0.7683,0.603,0.9789,0.0329,1517
+personal_advice_per_month,rate ratio,multivariable,Demographics,Subjective social status,1 SD,0.9602,0.8503,1.0843,0.5122,1517
+personal_advice_per_month,rate ratio,multivariable,ChatGPT use,Overall use (log(1 + conversations/month)),1 SD,3.1683,2.8712,3.4963,0.0,1517
+personal_advice_per_month,rate ratio,multivariable,ChatGPT use,Years using ChatGPT,1 SD,0.9131,0.8242,1.0116,0.0821,1517
+personal_advice_per_month,rate ratio,multivariable,Social connection,Loneliness (UCLA-3),1 SD,0.9989,0.877,1.1378,0.987,1517
+personal_advice_per_month,rate ratio,multivariable,Social connection,Friends to confide in,1 SD,1.1607,0.9908,1.3597,0.065,1517
+personal_advice_per_month,rate ratio,multivariable,Social connection,Social network (LSNS-6),1 SD,0.8859,0.7351,1.0678,0.2036,1517
+personal_advice_per_month,rate ratio,multivariable,Social connection,Reassurance seeking,1 SD,0.9908,0.9009,1.0898,0.8497,1517
+personal_advice_per_month,rate ratio,multivariable,Wellbeing,Anxiety/depression (PHQ-4),1 SD,0.9205,0.795,1.0658,0.2678,1517
+personal_advice_per_month,rate ratio,multivariable,Wellbeing,Wellbeing (WHO-5),1 SD,1.0302,0.9051,1.1727,0.652,1517
+personal_advice_per_month,rate ratio,multivariable,Wellbeing,Self-esteem,1 SD,0.8243,0.7189,0.9452,0.0057,1517
+personal_advice_per_month,rate ratio,multivariable,Personality,Extraversion,1 SD,0.8692,0.7767,0.9728,0.0147,1517
+personal_advice_per_month,rate ratio,multivariable,Personality,Agreeableness,1 SD,1.0305,0.9451,1.1236,0.4962,1517
+personal_advice_per_month,rate ratio,multivariable,Personality,Conscientiousness,1 SD,1.0574,0.9249,1.209,0.4139,1517
+personal_advice_per_month,rate ratio,multivariable,Personality,Neuroticism,1 SD,1.0881,0.9458,1.2519,0.2376,1517
+personal_advice_per_month,rate ratio,multivariable,Personality,Openness,1 SD,1.1187,1.0224,1.2241,0.0146,1517
+personal_advice_per_month,rate ratio,multivariable,Personality,Need for cognition,1 SD,1.0339,0.9445,1.1318,0.4697,1517
+personal_advice_per_month,rate ratio,multivariable,Personality,Intellectual humility,1 SD,1.0163,0.9052,1.141,0.7844,1517
+personal_advice_per_month,rate ratio,multivariable,Views of AI,Positive attitudes to AI,1 SD,0.8058,0.6872,0.9449,0.0079,1517
+personal_advice_per_month,rate ratio,multivariable,Views of AI,Negative attitudes to AI,1 SD,0.9314,0.8265,1.0497,0.2443,1517
+personal_advice_per_month,rate ratio,multivariable,Views of AI,Anthropomorphism,1 SD,1.129,1.0155,1.2552,0.0248,1517
+personal_advice_per_month,rate ratio,multivariable,Views of AI,Trust in chatbot,1 SD,1.0247,0.9079,1.1565,0.6932,1517
+personal_advice_per_month,rate ratio,multivariable,Views of AI,Ease of self-disclosure to chatbots,1 SD,1.4149,1.2145,1.6483,0.0,1517
+personal_advice_per_month,rate ratio,multivariable,Views of AI,Felt chatbot paternalism,1 SD,1.064,0.9617,1.1771,0.2291,1517
+share_personal_advice,percentage points,adjusted,Demographics,Age,1 SD,-0.0624,-0.4855,0.3608,0.7726,1517
+share_personal_advice,percentage points,adjusted,Demographics,Woman,yes vs no,3.7798,2.8344,4.7252,0.0,1517
+share_personal_advice,percentage points,adjusted,Demographics,Partnered,yes vs no,-2.8153,-3.8224,-1.8082,0.0,1517
+share_personal_advice,percentage points,adjusted,Demographics,Subjective social status,1 SD,-1.6586,-2.1796,-1.1377,0.0,1517
+share_personal_advice,percentage points,adjusted,ChatGPT use,Overall use (log(1 + conversations/month)),1 SD,1.1432,0.6646,1.6217,0.0,1517
+share_personal_advice,percentage points,adjusted,ChatGPT use,Years using ChatGPT,1 SD,-1.0698,-1.5892,-0.5503,0.0001,1517
+share_personal_advice,percentage points,adjusted,Social connection,Loneliness (UCLA-3),1 SD,1.9783,1.4445,2.5121,0.0,1517
+share_personal_advice,percentage points,adjusted,Social connection,Friends to confide in,1 SD,-1.2104,-1.7127,-0.7082,0.0,1517
+share_personal_advice,percentage points,adjusted,Social connection,Social network (LSNS-6),1 SD,-1.7023,-2.1857,-1.2189,0.0,1517
+share_personal_advice,percentage points,adjusted,Social connection,Reassurance seeking,1 SD,0.9925,0.487,1.498,0.0001,1517
+share_personal_advice,percentage points,adjusted,Wellbeing,Anxiety/depression (PHQ-4),1 SD,2.0437,1.5,2.5874,0.0,1517
+share_personal_advice,percentage points,adjusted,Wellbeing,Wellbeing (WHO-5),1 SD,-1.8496,-2.325,-1.3741,0.0,1517
+share_personal_advice,percentage points,adjusted,Wellbeing,Self-esteem,1 SD,-2.0255,-2.5723,-1.4787,0.0,1517
+share_personal_advice,percentage points,adjusted,Personality,Extraversion,1 SD,-1.1307,-1.62,-0.6414,0.0,1517
+share_personal_advice,percentage points,adjusted,Personality,Agreeableness,1 SD,-0.6231,-1.1452,-0.1009,0.0194,1517
+share_personal_advice,percentage points,adjusted,Personality,Conscientiousness,1 SD,-0.7582,-1.3152,-0.2012,0.0076,1517
+share_personal_advice,percentage points,adjusted,Personality,Neuroticism,1 SD,1.8435,1.2809,2.4061,0.0,1517
+share_personal_advice,percentage points,adjusted,Personality,Openness,1 SD,0.7122,0.2427,1.1818,0.0029,1517
+share_personal_advice,percentage points,adjusted,Personality,Need for cognition,1 SD,-0.2247,-0.745,0.2955,0.3972,1517
+share_personal_advice,percentage points,adjusted,Personality,Intellectual humility,1 SD,0.6515,0.1116,1.1914,0.018,1517
+share_personal_advice,percentage points,adjusted,Views of AI,Positive attitudes to AI,1 SD,-0.2041,-0.6813,0.2731,0.4018,1517
+share_personal_advice,percentage points,adjusted,Views of AI,Negative attitudes to AI,1 SD,-0.0693,-0.5081,0.3695,0.7568,1517
+share_personal_advice,percentage points,adjusted,Views of AI,Anthropomorphism,1 SD,0.6833,0.2178,1.1487,0.004,1517
+share_personal_advice,percentage points,adjusted,Views of AI,Trust in chatbot,1 SD,0.6086,0.1489,1.0682,0.0095,1517
+share_personal_advice,percentage points,adjusted,Views of AI,Ease of self-disclosure to chatbots,1 SD,2.3772,1.9638,2.7906,0.0,1517
+share_personal_advice,percentage points,adjusted,Views of AI,Felt chatbot paternalism,1 SD,0.4981,0.0157,0.9806,0.043,1517
+share_personal_advice,percentage points,adjusted,Self-reported use (near the outcome),Self-reported social use,1 SD,3.4068,2.8823,3.9314,0.0,1517
+share_personal_advice,percentage points,adjusted,Self-reported use (near the outcome),Self-reported guidance use,1 SD,0.588,0.0566,1.1194,0.0301,1517
+share_personal_advice,percentage points,adjusted,Self-reported use (near the outcome),Self-reported productivity use,1 SD,-1.2304,-1.7961,-0.6647,0.0,1517
+share_personal_advice,percentage points,multivariable,Demographics,Age,1 SD,0.2666,-0.1937,0.7269,0.2563,1517
+share_personal_advice,percentage points,multivariable,Demographics,Woman,yes vs no,2.6735,1.6696,3.6774,0.0,1517
+share_personal_advice,percentage points,multivariable,Demographics,Partnered,yes vs no,-1.974,-2.9815,-0.9664,0.0001,1517
+share_personal_advice,percentage points,multivariable,Demographics,Subjective social status,1 SD,-0.3918,-0.938,0.1543,0.1597,1517
+share_personal_advice,percentage points,multivariable,ChatGPT use,Overall use (log(1 + conversations/month)),1 SD,0.6565,0.1754,1.1377,0.0075,1517
+share_personal_advice,percentage points,multivariable,ChatGPT use,Years using ChatGPT,1 SD,-0.7808,-1.2729,-0.2887,0.0019,1517
+share_personal_advice,percentage points,multivariable,Social connection,Loneliness (UCLA-3),1 SD,0.0753,-0.6172,0.7678,0.8312,1517
+share_personal_advice,percentage points,multivariable,Social connection,Friends to confide in,1 SD,0.3008,-0.5076,1.1091,0.4658,1517
+share_personal_advice,percentage points,multivariable,Social connection,Social network (LSNS-6),1 SD,-0.7173,-1.487,0.0524,0.0678,1517
+share_personal_advice,percentage points,multivariable,Social connection,Reassurance seeking,1 SD,0.0918,-0.4455,0.6292,0.7376,1517
+share_personal_advice,percentage points,multivariable,Wellbeing,Anxiety/depression (PHQ-4),1 SD,0.4123,-0.2858,1.1104,0.2471,1517
+share_personal_advice,percentage points,multivariable,Wellbeing,Wellbeing (WHO-5),1 SD,-0.2667,-1.0172,0.4838,0.4861,1517
+share_personal_advice,percentage points,multivariable,Wellbeing,Self-esteem,1 SD,-0.5144,-1.3045,0.2758,0.202,1517
+share_personal_advice,percentage points,multivariable,Personality,Extraversion,1 SD,0.0018,-0.4943,0.4979,0.9944,1517
+share_personal_advice,percentage points,multivariable,Personality,Agreeableness,1 SD,0.1364,-0.3872,0.66,0.6097,1517
+share_personal_advice,percentage points,multivariable,Personality,Conscientiousness,1 SD,0.2437,-0.4079,0.8953,0.4635,1517
+share_personal_advice,percentage points,multivariable,Personality,Neuroticism,1 SD,0.5898,-0.0598,1.2393,0.0752,1517
+share_personal_advice,percentage points,multivariable,Personality,Openness,1 SD,0.4445,-0.0033,0.8923,0.0517,1517
+share_personal_advice,percentage points,multivariable,Personality,Need for cognition,1 SD,0.3214,-0.3029,0.9457,0.313,1517
+share_personal_advice,percentage points,multivariable,Personality,Intellectual humility,1 SD,0.2993,-0.243,0.8417,0.2794,1517
+share_personal_advice,percentage points,multivariable,Views of AI,Positive attitudes to AI,1 SD,-1.4693,-2.1438,-0.7948,0.0,1517
+share_personal_advice,percentage points,multivariable,Views of AI,Negative attitudes to AI,1 SD,-0.5842,-1.1296,-0.0389,0.0358,1517
+share_personal_advice,percentage points,multivariable,Views of AI,Anthropomorphism,1 SD,0.003,-0.5236,0.5297,0.9909,1517
+share_personal_advice,percentage points,multivariable,Views of AI,Trust in chatbot,1 SD,0.3324,-0.3252,0.9899,0.3219,1517
+share_personal_advice,percentage points,multivariable,Views of AI,Ease of self-disclosure to chatbots,1 SD,2.2906,1.7284,2.8528,0.0,1517
+share_personal_advice,percentage points,multivariable,Views of AI,Felt chatbot paternalism,1 SD,0.2078,-0.2656,0.6812,0.3896,1517

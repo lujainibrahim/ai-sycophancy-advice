@@ -1,0 +1,113 @@
+outcome,measure,n,spearman_rho,std_beta,p,q_bh
+share_any,loneliness_ucla3 (3-9),1545,0.2069,,0.0,0.0
+share_any,anxiety_depression_phq4 (0-12),1545,0.2308,,0.0,0.0
+share_any,wellbeing_who5 (0-25),1545,-0.2123,,0.0,0.0
+share_any,self_esteem_rosenberg (0-30),1545,-0.1903,,0.0,0.0
+share_any,reassurance_seeking_diri (1-7),1545,0.1445,,0.0,0.0
+share_any,social_network_lsns6 (0-30),1545,-0.1774,,0.0,0.0
+share_any,friends_confide (0-5),1545,-0.1519,,0.0,0.0
+share_any,chatbot_self_disclosure_ease (1-7),1545,0.3463,,0.0,0.0
+share_any,anthropomorphism (1-5),1545,0.1135,,0.0,0.0
+share_any,chatbot_trust_mdmt (0-7),1545,0.0748,,0.0032,0.0043
+share_any,self_reported_social_use (1-7),1545,0.4267,,0.0,0.0
+share_any,self_reported_productivity_use (1-7),1545,-0.1049,,0.0,0.0001
+share_any,self_reported_guidance_use (1-7),1545,0.1299,,0.0,0.0
+share_any,chatbot_days_per_week (0-4),1545,0.0927,,0.0003,0.0004
+share_any,ai_attitudes_positive_gaais (1-7),1545,0.0133,,0.6009,0.6232
+share_any,ai_attitudes_negative_gaais (1-7),1545,0.0006,,0.9815,0.9815
+share_any,felt_chatbot_paternalism (0-4),1545,0.0954,,0.0002,0.0003
+share_any,intellectual_humility (1-5),1545,0.0797,,0.0017,0.0024
+share_any,need_for_cognition (1-7),1545,-0.06,,0.0183,0.0213
+share_any,bfi_extraversion (1-7),1545,-0.0874,,0.0006,0.0009
+share_any,bfi_agreeableness (1-7),1545,-0.0718,,0.0047,0.006
+share_any,bfi_conscientiousness (1-7),1545,-0.059,,0.0204,0.0229
+share_any,bfi_neuroticism (1-7),1545,0.2197,,0.0,0.0
+share_any,bfi_openness (1-7),1545,0.0633,,0.0129,0.0157
+share_any,subjective_ses_ladder (1-10),1545,-0.1725,,0.0,0.0
+share_any,age (bracket midpoint),1545,-0.0135,,0.596,0.6232
+share_any,female (0/1),1517,0.2674,,0.0,0.0
+share_any,partnered (0/1),1545,-0.0867,,0.0006,0.001
+share_recent,loneliness_ucla3 (3-9),1179,0.2061,,0.0,0.0
+share_recent,anxiety_depression_phq4 (0-12),1179,0.1969,,0.0,0.0
+share_recent,wellbeing_who5 (0-25),1179,-0.1747,,0.0,0.0
+share_recent,self_esteem_rosenberg (0-30),1179,-0.1495,,0.0,0.0
+share_recent,reassurance_seeking_diri (1-7),1179,0.1074,,0.0002,0.0005
+share_recent,social_network_lsns6 (0-30),1179,-0.1549,,0.0,0.0
+share_recent,friends_confide (0-5),1179,-0.1217,,0.0,0.0001
+share_recent,chatbot_self_disclosure_ease (1-7),1179,0.3084,,0.0,0.0
+share_recent,anthropomorphism (1-5),1179,0.1029,,0.0004,0.0008
+share_recent,chatbot_trust_mdmt (0-7),1179,0.0732,,0.012,0.0152
+share_recent,self_reported_social_use (1-7),1179,0.3984,,0.0,0.0
+share_recent,self_reported_productivity_use (1-7),1179,-0.0761,,0.009,0.0126
+share_recent,self_reported_guidance_use (1-7),1179,0.1058,,0.0003,0.0006
+share_recent,chatbot_days_per_week (0-4),1179,0.0896,,0.0021,0.0034
+share_recent,ai_attitudes_positive_gaais (1-7),1179,0.0012,,0.9659,0.9659
+share_recent,ai_attitudes_negative_gaais (1-7),1179,-0.0119,,0.6831,0.7452
+share_recent,felt_chatbot_paternalism (0-4),1179,0.0874,,0.0027,0.0041
+share_recent,intellectual_humility (1-5),1179,0.1026,,0.0004,0.0008
+share_recent,need_for_cognition (1-7),1179,0.0105,,0.7186,0.7452
+share_recent,bfi_extraversion (1-7),1179,-0.0772,,0.008,0.0117
+share_recent,bfi_agreeableness (1-7),1179,-0.0541,,0.0634,0.074
+share_recent,bfi_conscientiousness (1-7),1179,-0.055,,0.0591,0.0719
+share_recent,bfi_neuroticism (1-7),1179,0.193,,0.0,0.0
+share_recent,bfi_openness (1-7),1179,0.0732,,0.0119,0.0152
+share_recent,subjective_ses_ladder (1-10),1179,-0.1639,,0.0,0.0
+share_recent,age (bracket midpoint),1179,-0.0112,,0.6996,0.7452
+share_recent,female (0/1),1158,0.2412,,0.0,0.0
+share_recent,partnered (0/1),1179,-0.0898,,0.002,0.0034
+slope_per_year,loneliness_ucla3 (3-9),1539,0.0608,,0.0171,0.0956
+slope_per_year,anxiety_depression_phq4 (0-12),1539,0.0533,,0.0366,0.1142
+slope_per_year,wellbeing_who5 (0-25),1539,-0.0442,,0.0832,0.1932
+slope_per_year,self_esteem_rosenberg (0-30),1539,-0.0155,,0.5431,0.6073
+slope_per_year,reassurance_seeking_diri (1-7),1539,0.0541,,0.0339,0.1142
+slope_per_year,social_network_lsns6 (0-30),1539,-0.061,,0.0167,0.0956
+slope_per_year,friends_confide (0-5),1539,-0.0424,,0.0966,0.1932
+slope_per_year,chatbot_self_disclosure_ease (1-7),1539,0.1168,,0.0,0.0
+slope_per_year,anthropomorphism (1-5),1539,0.0533,,0.0367,0.1142
+slope_per_year,chatbot_trust_mdmt (0-7),1539,0.0457,,0.0732,0.1863
+slope_per_year,self_reported_social_use (1-7),1539,0.1278,,0.0,0.0
+slope_per_year,self_reported_productivity_use (1-7),1539,-0.0287,,0.261,0.4568
+slope_per_year,self_reported_guidance_use (1-7),1539,0.0236,,0.3553,0.5237
+slope_per_year,chatbot_days_per_week (0-4),1539,0.0188,,0.4614,0.6073
+slope_per_year,ai_attitudes_positive_gaais (1-7),1539,0.0167,,0.5128,0.6073
+slope_per_year,ai_attitudes_negative_gaais (1-7),1539,-0.0424,,0.0964,0.1932
+slope_per_year,felt_chatbot_paternalism (0-4),1539,0.0264,,0.3001,0.4943
+slope_per_year,intellectual_humility (1-5),1539,0.0253,,0.3203,0.4983
+slope_per_year,need_for_cognition (1-7),1539,-0.0083,,0.7462,0.7651
+slope_per_year,bfi_extraversion (1-7),1539,0.0157,,0.5381,0.6073
+slope_per_year,bfi_agreeableness (1-7),1539,0.0147,,0.5639,0.6073
+slope_per_year,bfi_conscientiousness (1-7),1539,0.0076,,0.7651,0.7651
+slope_per_year,bfi_neuroticism (1-7),1539,0.0557,,0.0288,0.1142
+slope_per_year,bfi_openness (1-7),1539,0.0163,,0.5219,0.6073
+slope_per_year,subjective_ses_ladder (1-10),1539,-0.0515,,0.0435,0.1219
+slope_per_year,age (bracket midpoint),1539,0.0161,,0.5269,0.6073
+slope_per_year,female (0/1),1512,0.1244,,0.0,0.0
+slope_per_year,partnered (0/1),1539,-0.03,,0.2398,0.4476
+share_any (adjusted),loneliness_ucla3 (3-9),1517,,0.2075,0.0,0.0
+share_any (adjusted),anxiety_depression_phq4 (0-12),1517,,0.214,0.0,0.0
+share_any (adjusted),wellbeing_who5 (0-25),1517,,-0.1908,0.0,0.0
+share_any (adjusted),self_esteem_rosenberg (0-30),1517,,-0.2066,0.0,0.0
+share_any (adjusted),reassurance_seeking_diri (1-7),1517,,0.1059,0.0001,0.0001
+share_any (adjusted),social_network_lsns6 (0-30),1517,,-0.1809,0.0,0.0
+share_any (adjusted),friends_confide (0-5),1517,,-0.1311,0.0,0.0
+share_any (adjusted),chatbot_self_disclosure_ease (1-7),1517,,0.2551,0.0,0.0
+share_any (adjusted),anthropomorphism (1-5),1517,,0.0766,0.0016,0.0029
+share_any (adjusted),chatbot_trust_mdmt (0-7),1517,,0.0711,0.003,0.0048
+share_any (adjusted),self_reported_social_use (1-7),1517,,0.3581,0.0,0.0
+share_any (adjusted),self_reported_productivity_use (1-7),1517,,-0.1134,0.0001,0.0002
+share_any (adjusted),self_reported_guidance_use (1-7),1517,,0.0755,0.0057,0.0083
+share_any (adjusted),chatbot_days_per_week (0-4),1517,,0.0592,0.028,0.0316
+share_any (adjusted),ai_attitudes_positive_gaais (1-7),1517,,-0.0087,0.7223,0.7223
+share_any (adjusted),ai_attitudes_negative_gaais (1-7),1517,,-0.0104,0.6501,0.6761
+share_any (adjusted),felt_chatbot_paternalism (0-4),1517,,0.0614,0.0148,0.0183
+share_any (adjusted),intellectual_humility (1-5),1517,,0.0704,0.0128,0.0167
+share_any (adjusted),need_for_cognition (1-7),1517,,-0.0249,0.3588,0.3887
+share_any (adjusted),bfi_extraversion (1-7),1517,,-0.1179,0.0,0.0
+share_any (adjusted),bfi_agreeableness (1-7),1517,,-0.0661,0.0161,0.019
+share_any (adjusted),bfi_conscientiousness (1-7),1517,,-0.0786,0.0068,0.0093
+share_any (adjusted),bfi_neuroticism (1-7),1517,,0.1901,0.0,0.0
+share_any (adjusted),bfi_openness (1-7),1517,,0.0716,0.0039,0.0059
+share_any (adjusted),subjective_ses_ladder (1-10),1517,,-0.1715,0.0,0.0
+share_any (adjusted),age (bracket midpoint),1517,,,,
+share_any (adjusted),female (0/1),1517,,,,
+share_any (adjusted),partnered (0/1),1517,,-0.1378,0.0,0.0

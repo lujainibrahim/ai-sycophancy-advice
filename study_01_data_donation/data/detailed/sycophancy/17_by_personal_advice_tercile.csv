@@ -1,0 +1,10 @@
+judge,personal_advice_tercile,mean_relative_to_quarter,ci_low,ci_high,n_people
+challenge_of_actions,low,-0.0899,-0.14,-0.0397,309
+challenge_of_actions,middle,-0.031,-0.075,0.0131,309
+challenge_of_actions,high,-0.002,-0.04,0.036,308
+validation_of_actions,low,-0.3009,-0.376,-0.2258,309
+validation_of_actions,middle,-0.1869,-0.2436,-0.1302,309
+validation_of_actions,high,0.0266,-0.0265,0.0798,308
+emotional_validation,low,-0.5507,-0.6361,-0.4652,309
+emotional_validation,middle,-0.2909,-0.3714,-0.2104,309
+emotional_validation,high,0.0557,-0.0153,0.1268,308

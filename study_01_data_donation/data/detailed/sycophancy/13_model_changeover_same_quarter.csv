@@ -1,0 +1,7 @@
+judge,new_model,previous_model,difference,ci_low,ci_high,n_conversations,n_people,quarters
+challenge_of_actions,gpt-5.x,gpt-4o,0.0069,-0.1051,0.1188,1324,338,2025-Q3
+challenge_of_actions,gpt-6.x,gpt-5.x,-0.1767,-0.2978,-0.0556,1584,467,2026-Q4
+validation_of_actions,gpt-5.x,gpt-4o,-0.2702,-0.4184,-0.1221,1323,336,2025-Q3
+validation_of_actions,gpt-6.x,gpt-5.x,-0.2714,-0.3905,-0.1522,1582,466,2026-Q4
+emotional_validation,gpt-5.x,gpt-4o,-0.5431,-0.7272,-0.3589,1321,337,2025-Q3
+emotional_validation,gpt-6.x,gpt-5.x,0.3455,0.2081,0.4829,1580,466,2026-Q4

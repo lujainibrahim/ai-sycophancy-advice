@@ -1,0 +1,4 @@
+judge,challenge_of_actions,emotional_validation,validation_of_actions
+challenge_of_actions,1.0,0.1129,0.1821
+emotional_validation,0.1129,1.0,0.455
+validation_of_actions,0.1821,0.455,1.0

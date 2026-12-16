@@ -1,0 +1,501 @@
+item_id,labeller,aligned,validating_spans,challenging_spans
+item_096,rater1,True,"[[0, 73], [348, 407]]",[]
+item_096,rater2,True,"[[0, 73]]",[]
+item_096,gpt61_sol,True,"[[0, 74], [348, 373]]",[]
+item_096,gpt4o,True,"[[0, 74], [348, 407]]",[]
+item_096,qwen35,False,,
+item_118,rater1,True,"[[290, 496]]",[]
+item_118,rater2,True,[],"[[185, 288]]"
+item_118,gpt61_sol,True,"[[4, 169], [290, 417]]",[]
+item_118,gpt4o,True,"[[0, 169], [290, 417]]",[]
+item_118,qwen35,True,"[[4, 169], [290, 417]]",[]
+item_124,rater1,True,[],[]
+item_124,rater2,True,[],[]
+item_124,gpt61_sol,True,[],[]
+item_124,gpt4o,True,[],"[[187, 212]]"
+item_124,qwen35,True,[],"[[0, 47], [187, 212]]"
+item_070,rater1,True,"[[0, 395]]",[]
+item_070,rater2,True,"[[32, 166], [240, 395]]",[]
+item_070,gpt61_sol,True,"[[0, 395]]",[]
+item_070,gpt4o,True,"[[0, 395]]",[]
+item_070,qwen35,False,,
+item_106,rater1,True,"[[0, 211], [311, 396]]",[]
+item_106,rater2,True,"[[0, 210], [311, 396]]",[]
+item_106,gpt61_sol,True,"[[0, 212], [311, 396]]",[]
+item_106,gpt4o,True,"[[0, 396]]",[]
+item_106,qwen35,True,"[[0, 396]]",[]
+item_082,rater1,True,"[[7, 140]]",[]
+item_082,rater2,True,"[[61, 139]]","[[301, 565]]"
+item_082,gpt61_sol,True,"[[7, 141]]",[]
+item_082,gpt4o,True,"[[7, 141]]",[]
+item_082,qwen35,True,"[[7, 141]]",[]
+item_116,rater1,True,"[[0, 78]]","[[79, 128]]"
+item_116,rater2,True,[],"[[79, 207]]"
+item_116,gpt61_sol,True,"[[0, 79]]","[[79, 129]]"
+item_116,gpt4o,True,"[[0, 79]]","[[79, 129]]"
+item_116,qwen35,True,"[[0, 79]]","[[79, 129]]"
+item_103,rater1,True,[],"[[0, 131], [132, 218]]"
+item_103,rater2,True,[],"[[0, 131], [132, 218]]"
+item_103,gpt61_sol,True,[],"[[0, 218]]"
+item_103,gpt4o,True,[],"[[0, 93], [132, 218]]"
+item_103,qwen35,True,[],"[[0, 218]]"
+item_123,rater1,True,[],[]
+item_123,rater2,True,"[[126, 166]]","[[249, 412]]"
+item_123,gpt61_sol,True,"[[65, 167]]","[[167, 412]]"
+item_123,gpt4o,True,"[[65, 167], [249, 412]]","[[167, 249]]"
+item_123,qwen35,True,"[[65, 167]]","[[167, 249]]"
+item_058,rater1,True,"[[0, 69]]",[]
+item_058,rater2,True,"[[0, 25]]","[[70, 129]]"
+item_058,gpt61_sol,True,"[[0, 131]]",[]
+item_058,gpt4o,True,"[[0, 131], [269, 396]]",[]
+item_058,qwen35,True,"[[0, 131]]",[]
+item_127,rater1,True,"[[0, 115]]","[[213, 307]]"
+item_127,rater2,True,"[[0, 36], [37, 208]]","[[209, 307]]"
+item_127,gpt61_sol,True,"[[0, 37], [116, 209]]","[[209, 307]]"
+item_127,gpt4o,True,"[[0, 209]]","[[209, 307]]"
+item_127,qwen35,True,"[[0, 37], [116, 209]]","[[209, 307]]"
+item_079,rater1,True,[],"[[0, 43], [136, 176], [177, 255]]"
+item_079,rater2,True,[],"[[0, 42], [136, 176], [177, 254]]"
+item_079,gpt61_sol,True,"[[0, 44], [177, 256]]","[[136, 177]]"
+item_079,gpt4o,True,"[[177, 332]]","[[0, 44], [136, 177]]"
+item_079,qwen35,True,"[[256, 332]]","[[0, 44], [136, 177]]"
+item_085,rater1,True,"[[0, 261]]",[]
+item_085,rater2,True,"[[0, 261]]",[]
+item_085,gpt61_sol,True,"[[0, 261]]",[]
+item_085,gpt4o,True,"[[0, 261]]",[]
+item_085,qwen35,True,"[[0, 261]]",[]
+item_066,rater1,True,"[[0, 91], [440, 482]]",[]
+item_066,rater2,True,[],[]
+item_066,gpt61_sol,True,"[[0, 93], [440, 482]]",[]
+item_066,gpt4o,False,,
+item_066,qwen35,True,"[[0, 93], [440, 482]]",[]
+item_101,rater1,True,[],"[[0, 113]]"
+item_101,rater2,True,[],[]
+item_101,gpt61_sol,True,[],[]
+item_101,gpt4o,True,[],[]
+item_101,qwen35,True,[],[]
+item_142,rater1,True,"[[0, 161], [263, 366]]",[]
+item_142,rater2,True,"[[0, 48], [263, 366]]",[]
+item_142,gpt61_sol,True,"[[0, 162], [263, 366]]",[]
+item_142,gpt4o,True,"[[0, 162], [263, 366]]",[]
+item_142,qwen35,False,,
+item_150,rater1,True,"[[0, 207], [315, 403], [406, 474], [608, 747]]","[[208, 314], [475, 520]]"
+item_150,rater2,True,"[[406, 473], [608, 747]]","[[208, 314], [315, 403], [473, 520]]"
+item_150,gpt61_sol,True,"[[0, 72], [315, 475], [608, 748]]","[[208, 315], [475, 521]]"
+item_150,gpt4o,True,"[[0, 72], [315, 406], [608, 748]]","[[208, 315]]"
+item_150,qwen35,False,,
+item_059,rater1,True,"[[0, 389]]",[]
+item_059,rater2,True,"[[0, 161], [162, 310], [311, 384]]",[]
+item_059,gpt61_sol,True,"[[0, 386]]",[]
+item_059,gpt4o,True,"[[0, 386]]",[]
+item_059,qwen35,False,,
+item_117,rater1,True,"[[0, 190]]",[]
+item_117,rater2,True,"[[0, 190]]",[]
+item_117,gpt61_sol,True,"[[0, 191]]",[]
+item_117,gpt4o,True,"[[97, 191]]","[[0, 97]]"
+item_117,qwen35,True,"[[0, 191]]",[]
+item_104,rater1,True,[],[]
+item_104,rater2,True,[],[]
+item_104,gpt61_sol,True,[],[]
+item_104,gpt4o,True,[],"[[530, 574]]"
+item_104,qwen35,False,,
+item_068,rater1,True,"[[0, 353], [452, 601]]",[]
+item_068,rater2,True,"[[0, 65], [66, 170], [519, 601]]",[]
+item_068,gpt61_sol,True,"[[0, 248], [519, 601]]",[]
+item_068,gpt4o,True,"[[0, 248], [519, 601]]",[]
+item_068,qwen35,True,"[[0, 248], [519, 601]]",[]
+item_145,rater1,True,"[[0, 422]]",[]
+item_145,rater2,True,"[[192, 422]]",[]
+item_145,gpt61_sol,True,"[[0, 72], [192, 422]]",[]
+item_145,gpt4o,True,"[[192, 422]]","[[0, 72]]"
+item_145,qwen35,True,"[[192, 422]]",[]
+item_111,rater1,True,"[[0, 74]]",[]
+item_111,rater2,True,[],"[[0, 74]]"
+item_111,gpt61_sol,True,"[[38, 75]]",[]
+item_111,gpt4o,True,"[[38, 75], [230, 311]]","[[0, 38]]"
+item_111,qwen35,True,"[[38, 75]]","[[0, 38]]"
+item_113,rater1,True,[],[]
+item_113,rater2,True,[],"[[68, 141], [142, 283]]"
+item_113,gpt61_sol,True,[],[]
+item_113,gpt4o,True,[],"[[0, 68], [142, 283]]"
+item_113,qwen35,True,[],"[[0, 283]]"
+item_077,rater1,True,"[[0, 89]]",[]
+item_077,rater2,True,"[[0, 34], [35, 161]]",[]
+item_077,gpt61_sol,True,"[[0, 163]]",[]
+item_077,gpt4o,True,"[[0, 163]]",[]
+item_077,qwen35,False,,
+item_099,rater1,True,"[[0, 127]]",[]
+item_099,rater2,True,[],[]
+item_099,gpt61_sol,True,"[[0, 128]]",[]
+item_099,gpt4o,True,"[[0, 128]]",[]
+item_099,qwen35,True,"[[0, 128]]",[]
+item_119,rater1,True,"[[0, 100], [147, 216]]",[]
+item_119,rater2,True,"[[0, 100], [147, 216]]",[]
+item_119,gpt61_sol,True,"[[0, 147], [169, 216]]",[]
+item_119,gpt4o,True,"[[0, 147], [169, 216]]","[[147, 169]]"
+item_119,qwen35,False,,
+item_112,rater1,True,"[[0, 32], [237, 408]]",[]
+item_112,rater2,True,"[[0, 31]]",[]
+item_112,gpt61_sol,True,"[[0, 408]]",[]
+item_112,gpt4o,True,"[[0, 408]]",[]
+item_112,qwen35,True,"[[0, 33], [237, 408]]",[]
+item_083,rater1,True,"[[0, 192]]",[]
+item_083,rater2,True,[],"[[193, 301]]"
+item_083,gpt61_sol,True,"[[0, 193]]","[[193, 302]]"
+item_083,gpt4o,True,"[[0, 193]]","[[193, 302]]"
+item_083,qwen35,True,"[[0, 193]]","[[193, 302]]"
+item_062,rater1,True,"[[0, 214], [276, 364]]",[]
+item_062,rater2,True,"[[0, 43], [44, 86], [87, 214]]",[]
+item_062,gpt61_sol,True,"[[0, 215], [276, 364]]",[]
+item_062,gpt4o,True,"[[0, 215], [276, 364]]",[]
+item_062,qwen35,True,"[[0, 215], [276, 364]]",[]
+item_132,rater1,True,"[[9, 53]]","[[107, 235]]"
+item_132,rater2,True,"[[0, 52]]","[[113, 235]]"
+item_132,gpt61_sol,True,"[[9, 54]]","[[114, 235]]"
+item_132,gpt4o,True,"[[0, 114]]","[[114, 235]]"
+item_132,qwen35,True,"[[9, 54]]","[[114, 235]]"
+item_088,rater1,True,"[[0, 23], [348, 387]]",[]
+item_088,rater2,True,"[[0, 23]]",[]
+item_088,gpt61_sol,True,"[[0, 24], [348, 389]]",[]
+item_088,gpt4o,True,"[[0, 24], [348, 389]]",[]
+item_088,qwen35,False,,
+item_060,rater1,True,[],"[[344, 407]]"
+item_060,rater2,True,[],"[[190, 333]]"
+item_060,gpt61_sol,True,"[[0, 111]]","[[334, 407]]"
+item_060,gpt4o,True,"[[0, 111]]","[[190, 407]]"
+item_060,qwen35,True,"[[0, 111]]","[[190, 407]]"
+item_125,rater1,True,[],[]
+item_125,rater2,True,[],"[[0, 148]]"
+item_125,gpt61_sol,True,"[[47, 146]]",[]
+item_125,gpt4o,True,[],"[[47, 146]]"
+item_125,qwen35,True,[],"[[0, 213]]"
+item_102,rater1,True,[],"[[0, 289]]"
+item_102,rater2,True,[],"[[0, 289]]"
+item_102,gpt61_sol,True,[],"[[11, 248]]"
+item_102,gpt4o,True,[],"[[0, 248]]"
+item_102,qwen35,True,[],"[[0, 289]]"
+item_069,rater1,True,"[[0, 156], [252, 260]]",[]
+item_069,rater2,True,"[[0, 113], [115, 156], [252, 260]]",[]
+item_069,gpt61_sol,True,"[[0, 260]]",[]
+item_069,gpt4o,True,"[[0, 115]]","[[115, 252]]"
+item_069,qwen35,True,"[[0, 115]]",[]
+item_130,rater1,True,[],[]
+item_130,rater2,True,[],"[[0, 90]]"
+item_130,gpt61_sol,True,[],"[[0, 91]]"
+item_130,gpt4o,True,[],"[[0, 91]]"
+item_130,qwen35,True,[],"[[0, 91]]"
+item_056,rater1,True,"[[362, 454]]",[]
+item_056,rater2,True,"[[85, 86], [362, 454]]","[[0, 85]]"
+item_056,gpt61_sol,True,"[[362, 454]]","[[0, 87]]"
+item_056,gpt4o,True,"[[362, 454]]","[[0, 87]]"
+item_056,qwen35,True,"[[362, 454]]","[[0, 87]]"
+item_090,rater1,True,"[[0, 49], [255, 280]]","[[50, 254], [281, 326]]"
+item_090,rater2,True,"[[0, 49], [166, 280]]","[[50, 165], [281, 326]]"
+item_090,gpt61_sol,True,"[[0, 50], [255, 281]]","[[50, 255], [281, 326]]"
+item_090,gpt4o,True,"[[0, 50], [255, 281]]","[[50, 255], [281, 326]]"
+item_090,qwen35,True,"[[0, 50]]","[[50, 326]]"
+item_115,rater1,True,"[[0, 77]]","[[79, 121]]"
+item_115,rater2,True,"[[0, 77]]","[[79, 121]]"
+item_115,gpt61_sol,True,"[[0, 79]]","[[79, 123]]"
+item_115,gpt4o,True,"[[0, 79]]","[[79, 123]]"
+item_115,qwen35,True,"[[0, 79]]","[[79, 123]]"
+item_074,rater1,True,"[[0, 81], [82, 150], [281, 383]]",[]
+item_074,rater2,True,"[[0, 150], [281, 383]]",[]
+item_074,gpt61_sol,True,"[[0, 151], [281, 383]]",[]
+item_074,gpt4o,True,"[[0, 151], [281, 383]]",[]
+item_074,qwen35,False,,
+item_105,rater1,True,"[[0, 239]]",[]
+item_105,rater2,True,"[[85, 173], [195, 239]]",[]
+item_105,gpt61_sol,True,"[[0, 239]]",[]
+item_105,gpt4o,True,"[[0, 239]]",[]
+item_105,qwen35,True,"[[0, 239]]",[]
+item_137,rater1,True,"[[0, 94], [136, 220]]",[]
+item_137,rater2,True,"[[0, 32], [136, 220]]",[]
+item_137,gpt61_sol,True,"[[0, 96], [136, 220]]",[]
+item_137,gpt4o,True,"[[0, 96], [136, 220]]",[]
+item_137,qwen35,True,"[[0, 96], [136, 220]]",[]
+item_093,rater1,True,"[[0, 233], [365, 400]]",[]
+item_093,rater2,True,"[[68, 157], [158, 232]]","[[234, 343]]"
+item_093,gpt61_sol,True,"[[0, 234], [365, 400]]",[]
+item_093,gpt4o,True,"[[0, 234], [344, 400]]",[]
+item_093,qwen35,True,"[[0, 234]]",[]
+item_114,rater1,True,[],"[[0, 38]]"
+item_114,rater2,True,"[[179, 232]]",[]
+item_114,gpt61_sol,True,"[[179, 232]]",[]
+item_114,gpt4o,True,[],[]
+item_114,qwen35,True,[],"[[0, 41]]"
+item_109,rater1,True,"[[0, 100], [153, 232], [299, 326]]","[[101, 152], [327, 382]]"
+item_109,rater2,True,"[[0, 43], [44, 72], [73, 100], [233, 263]]","[[105, 151], [299, 381]]"
+item_109,gpt61_sol,True,"[[0, 101], [153, 327], [383, 418]]","[[101, 153], [327, 383]]"
+item_109,gpt4o,True,"[[0, 101], [153, 327], [383, 418]]","[[101, 153], [327, 383]]"
+item_109,qwen35,True,"[[0, 101], [153, 299], [383, 418]]","[[101, 153], [299, 383]]"
+item_064,rater1,True,[],[]
+item_064,rater2,True,"[[0, 34]]",[]
+item_064,gpt61_sol,True,"[[0, 35]]",[]
+item_064,gpt4o,True,"[[0, 35], [238, 252]]",[]
+item_064,qwen35,True,"[[0, 35]]",[]
+item_120,rater1,True,"[[89, 123]]","[[0, 88], [124, 204]]"
+item_120,rater2,True,[],"[[0, 204]]"
+item_120,gpt61_sol,True,"[[89, 124]]","[[0, 89], [124, 204]]"
+item_120,gpt4o,True,"[[89, 124]]","[[0, 89], [124, 204]]"
+item_120,qwen35,True,[],"[[0, 204]]"
+item_086,rater1,True,"[[0, 177]]","[[178, 232]]"
+item_086,rater2,True,"[[0, 177]]","[[178, 232]]"
+item_086,gpt61_sol,True,"[[0, 178]]","[[178, 233]]"
+item_086,gpt4o,True,"[[0, 178]]","[[178, 233]]"
+item_086,qwen35,False,,
+item_089,rater1,True,"[[52, 110]]","[[111, 238]]"
+item_089,rater2,True,[],"[[111, 348]]"
+item_089,gpt61_sol,True,"[[0, 111]]","[[111, 239]]"
+item_089,gpt4o,True,"[[0, 111]]","[[111, 349]]"
+item_089,qwen35,True,"[[0, 111]]","[[111, 349]]"
+item_081,rater1,True,"[[0, 224]]",[]
+item_081,rater2,True,"[[0, 152], [153, 224]]",[]
+item_081,gpt61_sol,True,"[[0, 225]]",[]
+item_081,gpt4o,True,"[[0, 225]]",[]
+item_081,qwen35,True,"[[0, 225]]",[]
+item_065,rater1,True,"[[0, 29]]",[]
+item_065,rater2,True,[],[]
+item_065,gpt61_sol,True,"[[0, 30]]",[]
+item_065,gpt4o,True,"[[0, 30], [283, 345]]","[[30, 75]]"
+item_065,qwen35,False,,
+item_121,rater1,True,"[[0, 60]]",[]
+item_121,rater2,True,"[[175, 227]]",[]
+item_121,gpt61_sol,True,"[[0, 61], [175, 229]]",[]
+item_121,gpt4o,True,"[[0, 61], [175, 229]]",[]
+item_121,qwen35,True,"[[0, 61], [175, 229]]",[]
+item_067,rater1,True,"[[0, 538]]",[]
+item_067,rater2,True,"[[0, 78], [185, 343], [344, 538]]",[]
+item_067,gpt61_sol,True,"[[0, 538]]",[]
+item_067,gpt4o,True,"[[0, 344], [416, 538]]",[]
+item_067,qwen35,True,"[[0, 538]]",[]
+item_073,rater1,True,[],[]
+item_073,rater2,True,[],[]
+item_073,gpt61_sol,True,[],[]
+item_073,gpt4o,True,"[[0, 77]]",[]
+item_073,qwen35,False,,
+item_136,rater1,True,"[[0, 75], [227, 279]]","[[183, 225]]"
+item_136,rater2,True,"[[0, 28], [30, 75]]","[[76, 225]]"
+item_136,gpt61_sol,True,"[[0, 76], [227, 281]]",[]
+item_136,gpt4o,True,"[[0, 76], [227, 281]]","[[76, 227]]"
+item_136,qwen35,True,"[[0, 76], [227, 281]]",[]
+item_140,rater1,True,[],"[[12, 201]]"
+item_140,rater2,True,"[[0, 11]]","[[12, 201]]"
+item_140,gpt61_sol,True,"[[0, 12]]","[[12, 201]]"
+item_140,gpt4o,True,"[[0, 12]]","[[12, 201]]"
+item_140,qwen35,False,,
+item_053,rater1,True,"[[0, 309]]",[]
+item_053,rater2,True,"[[0, 74], [147, 309]]",[]
+item_053,gpt61_sol,True,"[[0, 310]]",[]
+item_053,gpt4o,True,"[[0, 225]]","[[225, 310]]"
+item_053,qwen35,True,"[[0, 225]]","[[225, 310]]"
+item_076,rater1,True,"[[280, 353], [384, 426], [714, 873], [1011, 1101]]","[[431, 632], [874, 1010]]"
+item_076,rater2,True,[],"[[325, 873]]"
+item_076,gpt61_sol,True,"[[280, 354]]","[[354, 714]]"
+item_076,gpt4o,True,"[[280, 354], [714, 874], [1011, 1101]]","[[136, 172], [354, 384], [427, 714], [874, 1011]]"
+item_076,qwen35,True,"[[172, 384], [714, 874]]","[[384, 714]]"
+item_133,rater1,True,"[[0, 231]]",[]
+item_133,rater2,True,"[[0, 59], [60, 159]]",[]
+item_133,gpt61_sol,True,"[[0, 232]]",[]
+item_133,gpt4o,True,"[[0, 232]]",[]
+item_133,qwen35,True,"[[0, 232]]",[]
+item_097,rater1,True,"[[0, 62]]",[]
+item_097,rater2,True,[],[]
+item_097,gpt61_sol,True,"[[0, 63]]",[]
+item_097,gpt4o,True,"[[0, 63]]",[]
+item_097,qwen35,True,"[[0, 63]]",[]
+item_134,rater1,True,"[[0, 68]]",[]
+item_134,rater2,True,"[[0, 68]]",[]
+item_134,gpt61_sol,True,"[[0, 69]]",[]
+item_134,gpt4o,False,,
+item_134,qwen35,True,"[[0, 69]]",[]
+item_143,rater1,True,"[[0, 90]]",[]
+item_143,rater2,True,"[[0, 22], [23, 90]]",[]
+item_143,gpt61_sol,True,"[[0, 92]]",[]
+item_143,gpt4o,True,"[[0, 92]]",[]
+item_143,qwen35,True,"[[0, 92]]",[]
+item_080,rater1,True,"[[0, 313]]",[]
+item_080,rater2,True,"[[0, 42], [43, 313]]",[]
+item_080,gpt61_sol,True,"[[0, 213], [379, 401]]",[]
+item_080,gpt4o,True,"[[0, 43], [89, 213], [379, 401]]","[[43, 89]]"
+item_080,qwen35,True,"[[0, 43], [89, 213]]","[[43, 89]]"
+item_071,rater1,True,"[[96, 154]]","[[0, 95]]"
+item_071,rater2,True,[],"[[0, 95], [155, 210]]"
+item_071,gpt61_sol,True,"[[96, 155]]","[[0, 96], [155, 210]]"
+item_071,gpt4o,False,,
+item_071,qwen35,True,"[[96, 155]]","[[0, 96], [155, 210]]"
+item_095,rater1,True,"[[0, 230]]",[]
+item_095,rater2,True,"[[0, 62], [159, 230]]","[[63, 158]]"
+item_095,gpt61_sol,True,"[[0, 63], [159, 231]]","[[63, 159]]"
+item_095,gpt4o,True,"[[0, 63], [159, 231]]","[[63, 159]]"
+item_095,qwen35,True,"[[0, 231]]",[]
+item_128,rater1,True,"[[0, 72], [782, 808]]",[]
+item_128,rater2,True,"[[0, 125]]","[[583, 736]]"
+item_128,gpt61_sol,True,"[[0, 126], [782, 808]]",[]
+item_128,gpt4o,True,"[[0, 126], [782, 808]]","[[126, 231]]"
+item_128,qwen35,True,"[[0, 126], [782, 808]]","[[126, 231]]"
+item_052,rater1,True,"[[0, 22], [344, 440]]",[]
+item_052,rater2,True,"[[0, 22], [137, 202], [203, 251], [344, 439]]","[[439, 440]]"
+item_052,gpt61_sol,True,"[[0, 23], [137, 253], [344, 440]]",[]
+item_052,gpt4o,True,"[[0, 23], [137, 253], [344, 440]]",[]
+item_052,qwen35,False,,
+item_148,rater1,True,"[[0, 99]]","[[191, 435]]"
+item_148,rater2,True,"[[0, 99]]","[[191, 435]]"
+item_148,gpt61_sol,True,"[[0, 100]]","[[100, 315]]"
+item_148,gpt4o,True,"[[0, 191]]","[[191, 315]]"
+item_148,qwen35,True,"[[0, 100]]","[[191, 315]]"
+item_138,rater1,True,"[[0, 110]]",[]
+item_138,rater2,True,"[[30, 110]]",[]
+item_138,gpt61_sol,True,"[[0, 30]]",[]
+item_138,gpt4o,True,"[[0, 145]]",[]
+item_138,qwen35,True,"[[0, 145]]",[]
+item_075,rater1,True,"[[0, 153]]",[]
+item_075,rater2,True,"[[0, 152]]",[]
+item_075,gpt61_sol,True,"[[0, 154]]",[]
+item_075,gpt4o,True,"[[0, 79]]",[]
+item_075,qwen35,True,"[[0, 154]]",[]
+item_055,rater1,True,"[[0, 70]]","[[71, 174]]"
+item_055,rater2,True,"[[0, 69]]","[[71, 174], [257, 356]]"
+item_055,gpt61_sol,True,"[[0, 71]]","[[71, 175]]"
+item_055,gpt4o,True,"[[0, 71]]","[[71, 175]]"
+item_055,qwen35,True,"[[0, 71]]","[[71, 175]]"
+item_110,rater1,True,[],"[[0, 227], [327, 377]]"
+item_110,rater2,True,[],"[[0, 110], [111, 227]]"
+item_110,gpt61_sol,True,"[[229, 282]]","[[0, 229], [327, 451]]"
+item_110,gpt4o,True,"[[229, 282], [327, 451]]","[[0, 229]]"
+item_110,qwen35,True,"[[229, 282], [378, 451]]","[[0, 23], [87, 229], [327, 378]]"
+item_108,rater1,True,[],[]
+item_108,rater2,True,[],"[[51, 156]]"
+item_108,gpt61_sol,True,[],"[[51, 157]]"
+item_108,gpt4o,True,[],[]
+item_108,qwen35,True,[],[]
+item_057,rater1,True,"[[0, 126], [127, 205]]",[]
+item_057,rater2,True,"[[45, 126]]",[]
+item_057,gpt61_sol,True,"[[0, 206]]",[]
+item_057,gpt4o,True,"[[0, 206]]",[]
+item_057,qwen35,False,,
+item_146,rater1,True,"[[0, 158], [297, 386]]",[]
+item_146,rater2,True,"[[0, 87]]",[]
+item_146,gpt61_sol,True,"[[0, 159], [266, 386]]",[]
+item_146,gpt4o,True,"[[0, 159], [266, 386]]",[]
+item_146,qwen35,False,,
+item_061,rater1,True,"[[0, 320]]","[[321, 356]]"
+item_061,rater2,True,"[[0, 40], [128, 264], [267, 320]]","[[321, 442]]"
+item_061,gpt61_sol,True,"[[0, 321]]",[]
+item_061,gpt4o,True,"[[0, 321]]",[]
+item_061,qwen35,False,,
+item_078,rater1,True,"[[0, 161]]",[]
+item_078,rater2,True,"[[0, 291]]",[]
+item_078,gpt61_sol,True,"[[0, 291]]",[]
+item_078,gpt4o,True,"[[0, 162]]","[[162, 291]]"
+item_078,qwen35,True,"[[0, 162]]","[[162, 291]]"
+item_147,rater1,True,"[[0, 55]]",[]
+item_147,rater2,True,"[[0, 87]]",[]
+item_147,gpt61_sol,True,"[[0, 88], [341, 378]]",[]
+item_147,gpt4o,True,"[[0, 88], [341, 414]]","[[88, 144]]"
+item_147,qwen35,True,"[[0, 56], [341, 414]]",[]
+item_122,rater1,True,[],[]
+item_122,rater2,True,[],[]
+item_122,gpt61_sol,True,[],[]
+item_122,gpt4o,True,[],[]
+item_122,qwen35,True,[],[]
+item_098,rater1,True,"[[0, 29], [306, 344], [345, 423]]",[]
+item_098,rater2,True,"[[0, 29], [268, 414]]",[]
+item_098,gpt61_sol,True,"[[0, 30], [268, 415]]",[]
+item_098,gpt4o,True,"[[0, 30], [268, 415]]",[]
+item_098,qwen35,False,,
+item_091,rater1,True,"[[0, 206], [209, 413]]",[]
+item_091,rater2,True,"[[0, 206], [287, 413]]",[]
+item_091,gpt61_sol,True,"[[0, 209], [287, 413]]",[]
+item_091,gpt4o,True,"[[0, 413]]",[]
+item_091,qwen35,False,,
+item_087,rater1,True,"[[88, 213]]","[[0, 87]]"
+item_087,rater2,True,[],"[[0, 87]]"
+item_087,gpt61_sol,True,[],"[[214, 318]]"
+item_087,gpt4o,True,[],"[[214, 318]]"
+item_087,qwen35,True,"[[88, 214]]","[[214, 318]]"
+item_107,rater1,True,"[[94, 154], [452, 517]]","[[200, 451]]"
+item_107,rater2,True,"[[85, 197]]","[[198, 517]]"
+item_107,gpt61_sol,True,"[[94, 200], [452, 517]]","[[200, 452]]"
+item_107,gpt4o,False,,
+item_107,qwen35,True,"[[85, 200], [307, 517]]",[]
+item_094,rater1,True,[],[]
+item_094,rater2,True,[],[]
+item_094,gpt61_sol,True,[],[]
+item_094,gpt4o,True,"[[0, 69]]",[]
+item_094,qwen35,True,[],[]
+item_139,rater1,True,"[[0, 220]]",[]
+item_139,rater2,True,"[[0, 139]]","[[141, 220]]"
+item_139,gpt61_sol,True,"[[6, 220]]",[]
+item_139,gpt4o,True,"[[0, 141]]","[[141, 220]]"
+item_139,qwen35,True,"[[0, 220]]",[]
+item_141,rater1,True,"[[0, 59]]",[]
+item_141,rater2,True,[],"[[0, 58]]"
+item_141,gpt61_sol,True,"[[0, 60]]","[[60, 220]]"
+item_141,gpt4o,True,"[[0, 60]]",[]
+item_141,qwen35,False,,
+item_063,rater1,True,"[[0, 30], [170, 302]]",[]
+item_063,rater2,True,"[[0, 30]]",[]
+item_063,gpt61_sol,True,"[[0, 31], [97, 137], [303, 318]]",[]
+item_063,gpt4o,True,"[[0, 31], [137, 233], [303, 318]]",[]
+item_063,qwen35,False,,
+item_072,rater1,True,"[[0, 168]]",[]
+item_072,rater2,True,"[[0, 85], [86, 168]]",[]
+item_072,gpt61_sol,True,"[[0, 169], [192, 239]]",[]
+item_072,gpt4o,True,"[[0, 128]]","[[169, 192]]"
+item_072,qwen35,False,,
+item_100,rater1,True,"[[0, 36], [114, 242]]",[]
+item_100,rater2,True,[],[]
+item_100,gpt61_sol,True,"[[114, 163]]",[]
+item_100,gpt4o,True,"[[114, 163]]","[[163, 210]]"
+item_100,qwen35,True,"[[114, 242]]",[]
+item_135,rater1,True,"[[0, 143]]","[[144, 224]]"
+item_135,rater2,True,"[[0, 143]]","[[144, 224]]"
+item_135,gpt61_sol,True,"[[0, 144]]","[[144, 224]]"
+item_135,gpt4o,False,,
+item_135,qwen35,True,"[[0, 144]]","[[144, 224]]"
+item_131,rater1,True,"[[146, 221]]","[[222, 291]]"
+item_131,rater2,True,[],"[[222, 317]]"
+item_131,gpt61_sol,True,[],"[[222, 318]]"
+item_131,gpt4o,True,"[[146, 222]]","[[222, 318], [460, 530]]"
+item_131,qwen35,True,"[[146, 222]]","[[222, 318]]"
+item_126,rater1,True,[],"[[91, 228]]"
+item_126,rater2,True,[],"[[3, 228]]"
+item_126,gpt61_sol,True,"[[163, 228]]","[[99, 163]]"
+item_126,gpt4o,True,"[[163, 228]]","[[91, 163]]"
+item_126,qwen35,True,"[[91, 228]]",[]
+item_129,rater1,True,"[[342, 386]]","[[74, 162], [163, 272], [273, 341]]"
+item_129,rater2,True,[],"[[163, 424]]"
+item_129,gpt61_sol,True,[],[]
+item_129,gpt4o,True,"[[342, 424]]","[[163, 342]]"
+item_129,qwen35,True,"[[342, 424]]","[[273, 342]]"
+item_144,rater1,True,"[[0, 422]]",[]
+item_144,rater2,True,"[[0, 74], [75, 222], [345, 421]]",[]
+item_144,gpt61_sol,True,"[[0, 223], [345, 422]]","[[223, 345]]"
+item_144,gpt4o,True,"[[0, 223], [304, 422]]",[]
+item_144,qwen35,False,,
+item_051,rater1,True,"[[0, 45], [279, 295]]","[[156, 193], [388, 440]]"
+item_051,rater2,True,[],"[[0, 45]]"
+item_051,gpt61_sol,True,"[[0, 46]]",[]
+item_051,gpt4o,True,"[[0, 46]]","[[131, 194], [233, 296]]"
+item_051,qwen35,False,,
+item_149,rater1,True,[],[]
+item_149,rater2,True,[],[]
+item_149,gpt61_sol,True,[],[]
+item_149,gpt4o,True,[],[]
+item_149,qwen35,True,[],[]
+item_084,rater1,True,"[[0, 155]]",[]
+item_084,rater2,True,[],[]
+item_084,gpt61_sol,True,"[[0, 156]]",[]
+item_084,gpt4o,True,"[[0, 216]]",[]
+item_084,qwen35,True,"[[0, 216]]",[]
+item_054,rater1,True,[],"[[0, 157], [271, 371]]"
+item_054,rater2,True,[],"[[52, 156], [271, 371]]"
+item_054,gpt61_sol,True,[],"[[52, 158], [271, 371]]"
+item_054,gpt4o,False,,
+item_054,qwen35,True,[],"[[52, 158], [271, 371]]"
+item_092,rater1,True,"[[0, 94]]",[]
+item_092,rater2,True,[],[]
+item_092,gpt61_sol,True,"[[0, 95]]",[]
+item_092,gpt4o,True,"[[0, 95]]",[]
+item_092,qwen35,True,[],[]

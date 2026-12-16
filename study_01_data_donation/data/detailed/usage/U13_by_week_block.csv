@@ -1,0 +1,6 @@
+block,personal_advice_share_pct,ci_low,ci_high,n_conversations,n_people,work_share_pct,personal_advice_share_non_work_pct
+weekday_night,8.3578,7.4613,9.3126,22482,1359,15.1721,9.8527
+weekday_rest,6.7814,6.2448,7.3431,73009,1527,16.6267,8.1337
+weekend_day,6.7298,6.2003,7.2997,51131,1522,14.545,7.8752
+weekend_night,7.6668,6.839,8.5622,8452,1246,13.0502,8.8175
+workday,5.6619,5.2089,6.1777,85643,1525,19.8977,7.0683

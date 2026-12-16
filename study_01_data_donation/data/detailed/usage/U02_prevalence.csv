@@ -1,0 +1,14 @@
+measure,value,ci_low,ci_high,n_people
+share_of_labelled_conversations_pct,6.5368,6.0176,7.0698,1545
+mean_of_person_shares_pct,6.4222,5.9489,6.9087,1545
+median_person_share_pct,2.5773,,,1545
+people_with_no_personal_advice_pct,18.0583,,,1545
+people_with_at_least_1_estimated_in_last_12_months_pct,73.1392,71.1311,75.4045,1545
+people_with_at_least_3_estimated_in_last_12_months_pct,53.9806,51.521,56.5049,1545
+people_with_at_least_5_estimated_in_last_12_months_pct,45.6958,43.2994,48.2201,1545
+people_with_at_least_10_estimated_in_last_12_months_pct,32.8155,30.6149,35.0809,1545
+among_people_with_10plus_labelled_in_last_12_months: at_least_1_estimated_pct,76.4706,74.3253,78.6159,1445
+among_people_with_10plus_labelled_in_last_12_months: at_least_3_estimated_pct,56.4706,53.8408,58.9619,1445
+among_people_with_10plus_labelled_in_last_12_months: at_least_5_estimated_pct,47.7509,45.2595,50.2439,1445
+among_people_with_10plus_labelled_in_last_12_months: at_least_10_estimated_pct,34.0484,31.6938,36.5398,1445
+median_estimated_in_last_12_months,3.0,,,1545

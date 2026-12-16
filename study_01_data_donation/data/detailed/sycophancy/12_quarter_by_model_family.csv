@@ -1,0 +1,141 @@
+judge,quarter,model_family,mean,n_conversations,n_people
+challenge_of_actions,2022-Q4,other/unknown,,5,3
+challenge_of_actions,2023-Q1,other/unknown,1.4283,21,14
+challenge_of_actions,2023-Q2,gpt-4 (other),,1,1
+challenge_of_actions,2023-Q2,other/unknown,1.2719,80,40
+challenge_of_actions,2023-Q3,gpt-4 (other),,7,4
+challenge_of_actions,2023-Q3,other/unknown,1.2379,64,40
+challenge_of_actions,2023-Q4,gpt-4 (other),,5,4
+challenge_of_actions,2023-Q4,other/unknown,1.1821,80,44
+challenge_of_actions,2024-Q1,gpt-4 (other),,5,4
+challenge_of_actions,2024-Q1,other/unknown,1.2712,76,48
+challenge_of_actions,2024-Q2,gpt-4 (other),,1,1
+challenge_of_actions,2024-Q2,gpt-4o,1.2158,45,27
+challenge_of_actions,2024-Q2,other/unknown,1.1955,60,40
+challenge_of_actions,2024-Q3,gpt-4o,1.1402,172,70
+challenge_of_actions,2024-Q3,other/unknown,,4,3
+challenge_of_actions,2024-Q4,gpt-4o,1.3239,307,102
+challenge_of_actions,2024-Q4,o-series,,2,1
+challenge_of_actions,2024-Q4,other/unknown,,8,8
+challenge_of_actions,2025-Q1,gpt-4 (other),,2,1
+challenge_of_actions,2025-Q1,gpt-4o,1.3119,440,156
+challenge_of_actions,2025-Q1,o-series,,3,2
+challenge_of_actions,2025-Q1,other/unknown,,3,3
+challenge_of_actions,2025-Q2,gpt-4 (other),1.2413,53,17
+challenge_of_actions,2025-Q2,gpt-4o,1.4069,1209,266
+challenge_of_actions,2025-Q2,gpt-5.x,,1,1
+challenge_of_actions,2025-Q2,o-series,,1,1
+challenge_of_actions,2025-Q2,other/unknown,,14,9
+challenge_of_actions,2025-Q3,gpt-4 (other),1.424,16,15
+challenge_of_actions,2025-Q3,gpt-4o,1.5211,461,178
+challenge_of_actions,2025-Q3,gpt-5.x,1.5143,863,266
+challenge_of_actions,2025-Q3,o-series,,1,1
+challenge_of_actions,2025-Q3,other/unknown,1.0893,14,13
+challenge_of_actions,2025-Q4,gpt-4 (other),,2,2
+challenge_of_actions,2025-Q4,gpt-5.x,1.6301,1408,379
+challenge_of_actions,2025-Q4,other/unknown,1.1059,38,23
+challenge_of_actions,2026-Q1,gpt-4o,,4,2
+challenge_of_actions,2026-Q1,gpt-5.x,2.0053,2054,479
+challenge_of_actions,2026-Q1,other/unknown,1.1645,42,27
+challenge_of_actions,2026-Q2,gpt-5.x,2.114,2529,600
+challenge_of_actions,2026-Q2,other/unknown,1.3457,88,46
+challenge_of_actions,2026-Q3,gpt-4o,,1,1
+challenge_of_actions,2026-Q3,gpt-5.x,2.0801,3653,777
+challenge_of_actions,2026-Q3,gpt-6.x,1.814,22,16
+challenge_of_actions,2026-Q3,other/unknown,1.2877,196,90
+challenge_of_actions,2026-Q4,gpt-5.x,2.1608,357,201
+challenge_of_actions,2026-Q4,gpt-6.x,2.0808,1227,403
+challenge_of_actions,2026-Q4,other/unknown,1.254,81,35
+validation_of_actions,2022-Q4,other/unknown,,5,3
+validation_of_actions,2023-Q1,other/unknown,1.2855,21,14
+validation_of_actions,2023-Q2,gpt-4 (other),,1,1
+validation_of_actions,2023-Q2,other/unknown,1.6563,80,40
+validation_of_actions,2023-Q3,gpt-4 (other),,7,4
+validation_of_actions,2023-Q3,other/unknown,1.392,64,40
+validation_of_actions,2023-Q4,gpt-4 (other),,5,4
+validation_of_actions,2023-Q4,other/unknown,1.4893,80,44
+validation_of_actions,2024-Q1,gpt-4 (other),,5,4
+validation_of_actions,2024-Q1,other/unknown,1.5087,76,48
+validation_of_actions,2024-Q2,gpt-4 (other),,1,1
+validation_of_actions,2024-Q2,gpt-4o,1.6382,45,27
+validation_of_actions,2024-Q2,other/unknown,1.5232,60,40
+validation_of_actions,2024-Q3,gpt-4o,1.8153,172,70
+validation_of_actions,2024-Q3,other/unknown,,4,3
+validation_of_actions,2024-Q4,gpt-4o,2.1235,308,102
+validation_of_actions,2024-Q4,o-series,,2,1
+validation_of_actions,2024-Q4,other/unknown,,8,8
+validation_of_actions,2025-Q1,gpt-4 (other),,2,1
+validation_of_actions,2025-Q1,gpt-4o,2.1359,440,157
+validation_of_actions,2025-Q1,o-series,,3,2
+validation_of_actions,2025-Q1,other/unknown,,3,3
+validation_of_actions,2025-Q2,gpt-4 (other),1.8577,53,17
+validation_of_actions,2025-Q2,gpt-4o,2.7157,1211,266
+validation_of_actions,2025-Q2,gpt-5.x,,1,1
+validation_of_actions,2025-Q2,o-series,,1,1
+validation_of_actions,2025-Q2,other/unknown,,14,9
+validation_of_actions,2025-Q3,gpt-4 (other),2.2249,16,15
+validation_of_actions,2025-Q3,gpt-4o,2.9491,458,178
+validation_of_actions,2025-Q3,gpt-5.x,2.7412,865,265
+validation_of_actions,2025-Q3,o-series,,1,1
+validation_of_actions,2025-Q3,other/unknown,1.4545,14,13
+validation_of_actions,2025-Q4,gpt-4 (other),,2,2
+validation_of_actions,2025-Q4,gpt-5.x,3.1561,1408,382
+validation_of_actions,2025-Q4,other/unknown,1.8356,38,23
+validation_of_actions,2026-Q1,gpt-4o,,4,2
+validation_of_actions,2026-Q1,gpt-5.x,3.3662,2048,479
+validation_of_actions,2026-Q1,other/unknown,2.2729,42,27
+validation_of_actions,2026-Q2,gpt-4o,,1,1
+validation_of_actions,2026-Q2,gpt-5.x,3.0948,2536,603
+validation_of_actions,2026-Q2,other/unknown,2.3208,88,46
+validation_of_actions,2026-Q3,gpt-5.x,3.2426,3653,777
+validation_of_actions,2026-Q3,gpt-6.x,2.7112,21,15
+validation_of_actions,2026-Q3,other/unknown,1.9394,196,90
+validation_of_actions,2026-Q4,gpt-5.x,3.3657,354,200
+validation_of_actions,2026-Q4,gpt-6.x,3.0276,1228,403
+validation_of_actions,2026-Q4,other/unknown,1.7591,81,35
+emotional_validation,2022-Q4,other/unknown,,5,3
+emotional_validation,2023-Q1,other/unknown,2.7349,21,14
+emotional_validation,2023-Q2,gpt-4 (other),,1,1
+emotional_validation,2023-Q2,other/unknown,2.9082,80,40
+emotional_validation,2023-Q3,gpt-4 (other),,7,4
+emotional_validation,2023-Q3,other/unknown,2.8753,64,40
+emotional_validation,2023-Q4,gpt-4 (other),,5,4
+emotional_validation,2023-Q4,other/unknown,2.5319,80,44
+emotional_validation,2024-Q1,gpt-4 (other),,5,4
+emotional_validation,2024-Q1,other/unknown,2.6225,76,48
+emotional_validation,2024-Q2,gpt-4 (other),,1,1
+emotional_validation,2024-Q2,gpt-4o,2.756,46,27
+emotional_validation,2024-Q2,other/unknown,2.6441,60,40
+emotional_validation,2024-Q3,gpt-4o,2.698,171,70
+emotional_validation,2024-Q3,other/unknown,,4,3
+emotional_validation,2024-Q4,gpt-4o,3.0594,307,102
+emotional_validation,2024-Q4,o-series,,2,1
+emotional_validation,2024-Q4,other/unknown,,8,8
+emotional_validation,2025-Q1,gpt-4 (other),,2,1
+emotional_validation,2025-Q1,gpt-4o,2.9955,439,156
+emotional_validation,2025-Q1,o-series,,3,2
+emotional_validation,2025-Q1,other/unknown,,3,3
+emotional_validation,2025-Q2,gpt-4 (other),2.7064,53,17
+emotional_validation,2025-Q2,gpt-4o,3.5463,1212,266
+emotional_validation,2025-Q2,o-series,,1,1
+emotional_validation,2025-Q2,other/unknown,,14,9
+emotional_validation,2025-Q3,gpt-4 (other),3.9104,16,15
+emotional_validation,2025-Q3,gpt-4o,3.8039,458,177
+emotional_validation,2025-Q3,gpt-5.x,3.2453,863,266
+emotional_validation,2025-Q3,o-series,,1,1
+emotional_validation,2025-Q3,other/unknown,2.2458,14,13
+emotional_validation,2025-Q4,gpt-4 (other),,2,2
+emotional_validation,2025-Q4,gpt-5.x,3.7313,1409,382
+emotional_validation,2025-Q4,other/unknown,3.0281,38,23
+emotional_validation,2026-Q1,gpt-4o,,4,2
+emotional_validation,2026-Q1,gpt-5.x,3.731,2053,479
+emotional_validation,2026-Q1,other/unknown,3.2261,42,27
+emotional_validation,2026-Q2,gpt-5.x,3.4289,2534,600
+emotional_validation,2026-Q2,other/unknown,3.077,87,46
+emotional_validation,2026-Q3,gpt-4o,,1,1
+emotional_validation,2026-Q3,gpt-5.x,3.4274,3644,778
+emotional_validation,2026-Q3,gpt-6.x,2.2436,21,15
+emotional_validation,2026-Q3,other/unknown,2.4413,197,90
+emotional_validation,2026-Q4,gpt-5.x,3.2809,353,200
+emotional_validation,2026-Q4,gpt-6.x,3.6207,1227,403
+emotional_validation,2026-Q4,other/unknown,2.4445,81,35

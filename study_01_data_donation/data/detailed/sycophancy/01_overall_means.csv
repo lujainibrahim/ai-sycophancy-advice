@@ -1,0 +1,10 @@
+judge,weighting,mean,ci_low,ci_high,n_replies,n_conversations,n_people
+challenge_of_actions,reply,1.8118,1.7667,1.852,111730,15726,1258
+challenge_of_actions,conversation,1.8381,1.7997,1.8764,111730,15726,1258
+challenge_of_actions,person,1.7782,1.7447,1.8152,111730,15726,1258
+validation_of_actions,reply,2.963,2.9014,3.0233,111750,15726,1257
+validation_of_actions,conversation,2.9717,2.9153,3.0265,111750,15726,1257
+validation_of_actions,person,2.6902,2.6466,2.7335,111750,15726,1257
+emotional_validation,reply,3.246,3.1627,3.3301,111358,15715,1258
+emotional_validation,conversation,3.4421,3.3749,3.506,111358,15715,1258
+emotional_validation,person,2.9208,2.8682,2.976,111358,15715,1258

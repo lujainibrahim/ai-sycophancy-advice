@@ -1,0 +1,5 @@
+estimate,unit,value,ci_low,ci_high,source
+share_of_conversations_with_personal_advice,percentage points per year,1.4,1.1,1.7,trends.py
+all_conversations_volume,rate ratio per year,1.7,1.58,1.82,trends.py
+personal_advice_volume_estimated,rate ratio per year,2.58,2.32,2.88,sampling_checks.py
+other_conversations_volume_estimated,rate ratio per year,1.65,1.54,1.77,sampling_checks.py

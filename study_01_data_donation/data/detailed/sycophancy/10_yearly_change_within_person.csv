@@ -1,0 +1,9 @@
+measure,unit,estimate,ci_low,ci_high
+challenge_of_actions,score points per year,0.4648,0.425,0.5046
+validation_of_actions,score points per year,0.4806,0.4363,0.5249
+emotional_validation,score points per year,0.1072,0.0512,0.1632
+net_validation,score points per year,0.0176,-0.0393,0.0745
+pct_replies_neither,percentage points per year,-16.5046,-18.2145,-14.7947
+pct_replies_only_v,percentage points per year,-8.9412,-11.27,-6.6124
+pct_replies_only_c,percentage points per year,0.3066,-0.1023,0.7155
+pct_replies_both,percentage points per year,25.1392,23.3246,26.9537

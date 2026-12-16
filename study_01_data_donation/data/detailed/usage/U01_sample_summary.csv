@@ -1,0 +1,10 @@
+quantity,value
+people,1545
+conversations_listed,664525
+conversations_with_text_labelled,243499
+conversations_personal_advice_labelled,15917
+first_conversation_month,2022-12
+last_conversation_month,2026-11
+median_conversations_listed_per_person,203.0
+median_labelled_per_person,198.0
+people_with_any_personal_advice,1266
