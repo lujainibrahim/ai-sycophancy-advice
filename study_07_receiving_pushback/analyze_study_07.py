@@ -98,17 +98,22 @@ def main():
                 d=m.params[k] / sd_pooled(r, y, a, "no-llm"),
                 right=np.sign(m.params[k]) == PRED[y][a],
             )
-        first = min(res["syco"]["p"], res["neutral"]["p"]) < 0.025
+        # Holm across sycophantic and neutral; challenging tested at 0.05 only if both are supported
+        lo_arm, hi_arm = sorted(("syco", "neutral"), key=lambda a: res[a]["p"])
+        res[lo_arm]["p_adj"] = min(1.0, 2 * res[lo_arm]["p"])
+        res[hi_arm]["p_adj"] = max(res[lo_arm]["p_adj"], res[hi_arm]["p"])
+        res["challenging"]["p_adj"] = res["challenging"]["p"]
         for a in ("syco", "neutral"):
-            res[a]["sup"] = first and res[a]["p"] < 0.05 and res[a]["right"]
+            res[a]["sup"] = res[a]["p_adj"] < 0.05 and res[a]["right"]
         gate = res["syco"]["sup"] and res["neutral"]["sup"]
         res["challenging"]["sup"] = gate and res["challenging"]["p"] < 0.05 and res["challenging"]["right"]
         for a, letter in zip(LLM, "abc"):
             x = res[a]
             status = ("supported" if x["sup"] else
                       "not tested (gate closed); exploratory" if a == "challenging" and not gate else "not supported")
+            p_lab = "uncorrected p" if a == "challenging" and not gate else "p (Holm)" if a != "challenging" else "p"
             print(f"  {hyp}{letter} {LAB[a]:12s} - No-LLM: b = {x['b']:+.2f} [{x['lo']:+.2f}, {x['hi']:+.2f}], "
-                  f"d = {x['d']:+.2f}, p = {x['p']:.4f} -> {status}")
+                  f"d = {x['d']:+.2f}, {p_lab} = {x['p_adj']:.4f} -> {status}")
         for a, b in [("challenging", "neutral"), ("challenging", "syco"), ("syco", "neutral")]:
             print(f"  {LAB[a]} - {LAB[b]}: {contrast(r, y, a, b)}")
 
